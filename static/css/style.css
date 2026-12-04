@@ -1531,3 +1531,14 @@ body.eshop main { background: var(--pozadi-eshop); }
 
 /* větší dotykové body na fotce (mobil) */
 @media (max-width: 899px) { .body4 button { width: 44px; height: 44px; padding: 0; justify-content: center; background: transparent; box-shadow: none; backdrop-filter: none; } }
+
+/* 4. 12. 2026 – připomínky K. Polívkové: výraznější úvod na PC, větší „Co stavíme“ */
+.svety-st__nadpis { font-size: clamp(1rem, 1.5vw, 1.3rem) !important; letter-spacing: .1em !important; display: inline-flex; align-items: center; gap: .8em; }
+.svety-st__nadpis::before { content: ""; width: 34px; height: 2px; background: var(--zlata); flex: none; }
+@media (min-width: 900px) {
+  .hero__text { max-width: 60rem; }
+  .hero .stitek { font-size: clamp(1rem, 1.15vw, 1.2rem); letter-spacing: .1em; color: #fff; gap: .9em; margin-bottom: 1.8rem; text-shadow: 0 1px 14px rgba(7,3,39,.7); }
+  .hero .stitek::before { width: 40px; }
+  .hero h1 { font-size: clamp(6rem, 12.5vw, 13rem); font-weight: 500; letter-spacing: -0.055em; text-shadow: 0 4px 40px rgba(7,3,39,.45); }
+  .hero__perex { font-size: clamp(1.15rem, 1.45vw, 1.4rem); max-width: 44ch; color: rgba(255,255,255,.92); }
+}

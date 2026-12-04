@@ -1,15 +1,15 @@
 {% extends "_eshop.html" %}
 {% set titulek = "E-shop Safe Ocean – mořská a sladkovodní akvaristika, jezírka, terária" %}
-{% set popis = "E-shop pro akvaristy a teraristy: mořské a sladkovodní ryby, korály, rostliny, technika, krmiva, jezírka a terária. Osobní odběr v Praze 3, rozvoz po Praze." %}
+{% set popis = "E-shop pro akvaristy a teraristy: mořské a sladkovodní ryby, korály, rostliny, technika, krmiva, jezírka a terária. Osobní odběr v Praze 5, rozvoz po Praze." %}
 {% set cesta = "eshop/" %}
 {% macro polozek(n) %}{{ n }} {% if n == 1 %}položka{% elif 2 <= n <= 4 %}položky{% else %}položek{% endif %}{% endmacro %}
 {% block obsah %}
 <section class="eshop-uvod">
   <div class="wrap">
     <div class="eshop-uvod__hlava">
-      <div><p class="stitek">E-shop Safe Ocean · Praha&nbsp;3</p>
+      <div><p class="stitek">E-shop Safe Ocean · Praha&nbsp;5</p>
       <h1>{{ "E-shop pro akvaristy a teraristy"|cz }}</h1></div>
-      <p class="perex">{{ "Vybíráme to, co sami používáme u akvárií a terárií našich klientů. Živé zboží si můžete prohlédnout a vyzvednout osobně v Praze 3."|cz }}</p>
+      <p class="perex">{{ "Vybíráme to, co sami používáme u akvárií a terárií našich klientů. Živé zboží si můžete prohlédnout a vyzvednout osobně v Praze 5."|cz }}</p>
     </div>
     <div class="nadrze" data-nadrze>
       {% for s in data.svety %}
@@ -25,7 +25,7 @@
       {% endfor %}
     </div>
     <ul class="eshop-pruh">
-      <li><b>Osobní odběr v&nbsp;Praze&nbsp;3</b> {{ "živé a mražené zboží i rozvozem po Praze"|cz }}</li>
+      <li><b>Osobní odběr v&nbsp;Praze&nbsp;5</b> {{ "živé a mražené zboží i rozvozem po Praze"|cz }}</li>
       <li><b>Suché zboží po celé ČR</b> {{ "Zásilkovna nebo PPL do 2 dnů"|cz }}</li>
       <li><b>Poradíme s výběrem</b> {{ "podle obyvatel i vaší vody"|cz }}</li>
     </ul>

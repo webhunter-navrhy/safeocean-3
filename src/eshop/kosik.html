@@ -3,7 +3,7 @@
 {% set cesta = "eshop/kosik/" %}
 {% set noindex = True %}
 {% set dopravy = [
-  {"id": "osobni", "nazev": "Osobní odběr – Praha 3", "popis": site.kontakt.adresa.ulice ~ ", po domluvě termínu", "cena": 0, "zive": True},
+  {"id": "osobni", "nazev": "Osobní odběr – Praha 5", "popis": site.kontakt.adresa.ulice ~ ", po domluvě termínu", "cena": 0, "zive": True},
   {"id": "rozvoz", "nazev": "Rozvoz po Praze", "popis": "Živé zboží v termostatickém boxu, termín domluvíme", "cena": 190, "zive": True},
   {"id": "zasilkovna", "nazev": "Zásilkovna – výdejní místo", "popis": "Jen suché zboží, doručení do 2 pracovních dnů", "cena": 89, "zive": False},
   {"id": "ppl", "nazev": "PPL – na adresu", "popis": "Jen suché zboží, doručení do 2 pracovních dnů", "cena": 139, "zive": False}
@@ -26,7 +26,7 @@
   <form class="kosik" data-kosik-obsah hidden novalidate>
     <div>
       <ul class="kosik__polozky" data-kosik-seznam></ul>
-      <p class="pozn-ram" data-ziva-pozn hidden style="margin-top:20px">{{ "V košíku je živé nebo mražené zboží. To předáváme jen osobně v Praze 3 nebo rozvozem po Praze, proto jsou ostatní způsoby dopravy vypnuté."|cz }}</p>
+      <p class="pozn-ram" data-ziva-pozn hidden style="margin-top:20px">{{ "V košíku je živé nebo mražené zboží. To předáváme jen osobně v Praze 5 nebo rozvozem po Praze, proto jsou ostatní způsoby dopravy vypnuté."|cz }}</p>
 
       <div class="pokladna">
         <section>

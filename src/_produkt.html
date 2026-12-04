@@ -61,12 +61,12 @@
       </form>
       <ul class="produkt__body">
         {% if p.ziva %}
-        <li><span><b>Živé zboží:</b> {{ "osobní odběr v Praze 3 nebo rozvoz po Praze v termostatickém boxu. Poštou neposíláme."|cz }} <a href="{{ url('eshop/doprava-a-platba') }}#zive">Více</a></span></li>
+        <li><span><b>Živé zboží:</b> {{ "osobní odběr v Praze 5 nebo rozvoz po Praze v termostatickém boxu. Poštou neposíláme."|cz }} <a href="{{ url('eshop/doprava-a-platba') }}#zive">Více</a></span></li>
         <li><span><b>Před nákupem poradíme,</b> {{ ("jestli se druh hodí k vašim obyvatelům a do vašeho " ~ ("jezírka." if sv.slug == "jezirka" else "akvária."))|cz }}</span></li>
         {% elif p.mrazene %}
-        <li><span><b>Mražené krmivo:</b> {{ "osobní odběr v Praze 3 nebo rozvoz po Praze, nerozmrazujeme."|cz }} <a href="{{ url('eshop/doprava-a-platba') }}">Doprava</a></span></li>
+        <li><span><b>Mražené krmivo:</b> {{ "osobní odběr v Praze 5 nebo rozvoz po Praze, nerozmrazujeme."|cz }} <a href="{{ url('eshop/doprava-a-platba') }}">Doprava</a></span></li>
         {% else %}
-        <li><span><b>Doprava:</b> {{ "Zásilkovna, PPL nebo osobní odběr v Praze 3."|cz }} <a href="{{ url('eshop/doprava-a-platba') }}">Ceny dopravy</a></span></li>
+        <li><span><b>Doprava:</b> {{ "Zásilkovna, PPL nebo osobní odběr v Praze 5."|cz }} <a href="{{ url('eshop/doprava-a-platba') }}">Ceny dopravy</a></span></li>
         {% endif %}
         {% if k.slug in ["morska-akvaria", "morska-technika", "sladkovodni-akvaria", "sladkovodni-technika", "reverzni-osmoza"] %}<li><span><b>Instalace:</b> {{ "techniku i akvárium vám můžeme zapojit a nastavit."|cz }} <a href="{{ url('servis') }}">Servis</a></span></li>
         {% elif k.slug in ["jezirka-filtrace", "jezirka-cerpadla", "jezirka-vystavba"] %}<li><span><b>Stavba jezírka:</b> {{ "jezírko vám navrhneme, postavíme i zapojíme techniku."|cz }} <a href="{{ url('kontakt') }}">Napište nám</a></span></li>
