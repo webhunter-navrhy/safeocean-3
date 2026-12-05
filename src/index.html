@@ -47,7 +47,7 @@
     <h2 id="svety-h" class="svety-st__nadpis">Co stavíme</h2>
     <ul class="svety-st__seznam">
       {% set svety_st = [
-        ("Mořská akvária", "Korálový útes, ryby a bezobratlí. Nejvíc barev, nejvíc péče – o obojí se postaráme.", "f/utes-siroky.jpg", "Mořské akvárium s korálovým útesem", "akvaria-na-miru#typy"),
+        ("Mořská akvária", "Korálový útes, ryby a bezobratlí. Nejvíc barev, nejvíc péče – o obojí se postaráme.", "r/panelak-1.jpg", "Mořské akvárium s korálovým útesem a vánočním stromkem", "akvaria-na-miru#typy"),
         ("Sladkovodní akvária", "Rostliny, terče a hejna. Klid a přirozená elegance, která se hodí domů i do kanceláře.", "f/terce-chodba.jpg", "Sladkovodní akvárium s terči v chodbě", "akvaria-na-miru#typy"),
         ("Terária", "Prales za sklem: rostliny, kořeny, mlha a osvětlení s UVB pro plazy i obojživelníky.", "f/terarium.jpg", "Pralesní terárium s rostlinami a kořeny", "akvaria-na-miru#typy"),
         ("Pro firmy", "Recepce, lobby a zasedačky. Akvárium, které zaujme při každé schůzce – servis řešíme za vás.", "f/lobby-vaclav.jpg", "Sladkovodní akvárium v lobby firmy", "akvaria-na-miru#umisteni")
@@ -70,10 +70,10 @@
   </div>
   <div class="wrap projekty4__balicek">
     {% set poradi = ['kancelar-co-zaujme','obyvaci-stena','lobby-firmy','klid-domova','akvarium-v-panelovem-dome'] %}
-    {% set fotky_p = {'kancelar-co-zaujme': 'r/kancelar-1.jpg', 'obyvaci-stena': 'r/stena-2.jpg', 'lobby-firmy': 'r/lobby-2.jpg', 'klid-domova': 'r/domov-2.jpg', 'akvarium-v-panelovem-dome': 'r/panelak-1.jpg'} %}
+    {% set fotky_p = {'kancelar-co-zaujme': 'r/kancelar-1.jpg', 'obyvaci-stena': 'r/stena-2.jpg', 'lobby-firmy': 'r/lobby-2.jpg', 'klid-domova': 'r/domov-sladkovodni.jpg', 'akvarium-v-panelovem-dome': 'r/panelak-2.jpg'} %}
     {% for slug in poradi %}{% set i = loop.index %}{% for r in data.realizace if r.slug == slug %}
     <a class="karta-p" href="{{ url('realizace/' ~ r.slug) }}" style="--i: {{ i }}">
-      <span class="karta-p__foto">{{ img(fotky_p[slug], alt=r.alt, sizes="(min-width: 1400px) 1320px, 100vw") }}</span>
+      <span class="karta-p__foto">{{ img(fotky_p[slug], alt=r.alt, sizes="(min-width: 1400px) 1320px, 100vw", styl=("object-position:18% 45%" if slug == "klid-domova" else "")) }}</span>
       <span class="karta-p__nahore"><i>(0{{ i }})</i><span>{{ r.prostor }} · {{ r.rok }}</span></span>
       <span class="karta-p__dole">
         <span class="karta-p__jm"><b>{{ r.nazev|cz }}</b><span>{{ r.perex|cz }}</span></span>
