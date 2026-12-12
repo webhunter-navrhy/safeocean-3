@@ -13,7 +13,7 @@
     {% if p.stitek %}<span class="tag {{ 'tag--akce' if p.cena_puvodni else 'tag--modra' }}">{{ p.stitek }}{% if p.cena_puvodni %} −{{ ((1 - cena0 / p.cena_puvodni) * 100)|round|int }}&nbsp;%{% endif %}</span>{% endif %}
   </div>{% endif %}
   <div class="karta__telo">
-    <p class="karta__znacka">{% if p.znacka %}{{ p.znacka }}{% else %}{{ p.kategorie.kratce or p.kategorie.nazev }}{% endif %}</p>
+    <p class="karta__znacka">{% if p.znacka %}{{ p.znacka }}{% else %}{{ p.kategorie.plny or p.kategorie.nazev }}{% endif %}</p>
     <h3 class="karta__nazev"><a href="{{ url('eshop/produkt/' ~ p.slug) }}">{{ p.nazev|cz }}</a></h3>
     {% if p.kratky_popis %}<p class="karta__popis">{{ p.kratky_popis|cz }}</p>{% endif %}
     <div class="karta__pata">

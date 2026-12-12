@@ -1,67 +1,494 @@
 [
-  {"slug": "morske-ryby", "svet": "morska-akvaristika", "nazev": "Mořské ryby", "foto": "f/morske-ryby.jpg", "foto_typ": "foto", "alt": "Bodlok a čtverzubec v mořském akváriu",
-   "popis": "Ryby do útesových akvárií. U každého druhu najdete velikost v dospělosti, minimální akvárium a s kým se snese."},
-  {"slug": "koraly", "svet": "morska-akvaristika", "nazev": "Korály", "foto": "f/koraly-detail.jpg", "foto_typ": "foto", "alt": "Měkké korály a zoanthusy v mořském akváriu",
-   "popis": "Měkké korály, LPS i SPS – odnože i kolonie. U každého korálu světlo, proudění a náročnost."},
-  {"slug": "bezobratli", "svet": "morska-akvaristika", "nazev": "Bezobratlí", "foto": "", "foto_typ": "foto", "alt": "",
-   "popis": "Krevety, sasanky a úklidová četa, která drží útes čistý."},
-  {"slug": "morska-akvaria", "svet": "morska-akvaristika", "nazev": "Mořská akvária a sety", "kratce": "Akvária a sety", "foto": "", "foto_typ": "packshot", "alt": "",
-   "popis": "Kompletní mořské systémy se sumpem a skříní, od nano kostky po útes 300 l. Když rozměr nesedí, postavíme akvárium na míru."},
-  {"slug": "morska-technika", "svet": "morska-akvaristika", "nazev": "Technika pro mořská akvária", "kratce": "Technika", "foto": "", "foto_typ": "packshot", "alt": "",
-   "popis": "Osvětlení, proudová čerpadla, odpěňovače, topení, dolévání a dávkovací pumpy. Techniku vám můžeme i nainstalovat."},
-  {"slug": "morska-sul-a-voda", "svet": "morska-akvaristika", "nazev": "Mořská voda a sůl", "kratce": "Voda a sůl", "foto": "", "foto_typ": "packshot", "alt": "",
-   "popis": "Mořské soli pro útesová akvária a hotová mořská voda."},
-  {"slug": "morska-pece", "svet": "morska-akvaristika", "nazev": "Testy a doplňky", "foto": "", "foto_typ": "packshot", "alt": "",
-   "popis": "Testy KH, vápníku, dusičnanů a fosfátů, stopové prvky a doplňky pro korály."},
-  {"slug": "morska-krmiva", "svet": "morska-akvaristika", "nazev": "Krmení pro mořská akvária", "kratce": "Krmení", "foto": "", "foto_typ": "packshot", "alt": "",
-   "popis": "Granule, vločky, krmiva pro korály a mražené krmivo – mražené jen s osobním odběrem nebo rozvozem po Praze."},
-  {"slug": "reverzni-osmoza", "svet": "morska-akvaristika", "nazev": "Reverzní osmóza", "foto": "", "foto_typ": "packshot", "alt": "",
-   "popis": "RO a RO+DI jednotky pro čistou vodu do mořského akvária, náhradní membrány a pryskyřice."},
-  {"slug": "morska-dekorace", "svet": "morska-akvaristika", "nazev": "Dekorace a kameny", "foto": "", "foto_typ": "packshot", "alt": "",
-   "popis": "Aragonitový písek a útesové kameny pro stavbu útesu."},
-  {"slug": "nahradni-dily", "svet": "morska-akvaristika", "nazev": "Náhradní díly", "foto": "", "foto_typ": "packshot", "alt": "",
-   "popis": "Rotory, filtrační hmoty a další díly k technice, kterou prodáváme a servisujeme."},
-
-  {"slug": "sladkovodni-ryby", "svet": "sladkovodni-akvaristika", "nazev": "Sladkovodní ryby a krevety", "kratce": "Ryby a krevety", "foto": "f/terce-rostliny.jpg", "foto_typ": "foto", "alt": "Terčovec mezi rostlinami ve sladkovodním akváriu",
-   "popis": "Terčovci, tetry, sumečci i krevety. U každého druhu teplota, pH a velikost hejna."},
-  {"slug": "rostliny", "svet": "sladkovodni-akvaristika", "nazev": "Akvarijní rostliny", "kratce": "Rostliny", "foto": "f/rostliny.jpg", "foto_typ": "foto", "alt": "Husté akvarijní rostliny s tetrami",
-   "popis": "Rostliny do popředí, středu i pozadí, epifyty na kořeny a kameny. V květináči i in vitro."},
-  {"slug": "sladkovodni-akvaria", "svet": "sladkovodni-akvaristika", "nazev": "Sladkovodní akvária a sety", "kratce": "Akvária a sety", "foto": "", "foto_typ": "packshot", "alt": "",
-   "popis": "Akvárijní sety s osvětlením a filtrem, od nano nádrže po akvárium se skříňkou."},
-  {"slug": "sladkovodni-technika", "svet": "sladkovodni-akvaristika", "nazev": "Technika pro sladkovodní akvária", "kratce": "Technika", "foto": "", "foto_typ": "packshot", "alt": "",
-   "popis": "Vnější a vnitřní filtry, topítka a osvětlení."},
-  {"slug": "sladkovodni-krmiva", "svet": "sladkovodni-akvaristika", "nazev": "Krmení pro sladkovodní akvária", "kratce": "Krmení", "foto": "", "foto_typ": "packshot", "alt": "",
-   "popis": "Vločky, granule, tablety pro sumce a krmiva pro krevety."},
-  {"slug": "sladkovodni-pece", "svet": "sladkovodni-akvaristika", "nazev": "Péče o vodu a hnojiva", "foto": "", "foto_typ": "packshot", "alt": "",
-   "popis": "Úpravci vody, bakterie, hnojiva a tekutý uhlík pro rostliny."},
-  {"slug": "sladkovodni-dekorace", "svet": "sladkovodni-akvaristika", "nazev": "Kořeny, kameny a substráty", "foto": "", "foto_typ": "packshot", "alt": "",
-   "popis": "Kořeny, kameny a aktivní substráty pro aquascaping."},
-
-  {"slug": "jezirkove-ryby", "svet": "jezirka", "nazev": "Jezírkové ryby", "foto": "", "foto_typ": "foto", "alt": "",
-   "popis": "Koi a další ryby do zahradních jezírek. U každého druhu velikost, potřebný objem a zimování."},
-  {"slug": "jezirka-filtrace", "svet": "jezirka", "nazev": "Filtrace a UV lampy", "foto": "", "foto_typ": "packshot", "alt": "",
-   "popis": "Tlakové filtry a UV-C lampy pro čistou vodu bez řas."},
-  {"slug": "jezirka-cerpadla", "svet": "jezirka", "nazev": "Čerpadla a vzduchování", "foto": "", "foto_typ": "packshot", "alt": "",
-   "popis": "Filtrační a fontánová čerpadla, vzduchovací sety."},
-  {"slug": "jezirka-krmiva", "svet": "jezirka", "nazev": "Krmení pro jezírka", "kratce": "Krmení", "foto": "", "foto_typ": "packshot", "alt": "",
-   "popis": "Plovoucí tyčinky a granule pro koi a jezírkové ryby."},
-  {"slug": "jezirka-pece", "svet": "jezirka", "nazev": "Péče o vodu v jezírku", "kratce": "Péče o vodu", "foto": "", "foto_typ": "packshot", "alt": "",
-   "popis": "Úprava vody, přípravky proti řasám a bakterie."},
-  {"slug": "jezirka-rostliny", "svet": "jezirka", "nazev": "Jezírkové rostliny", "foto": "", "foto_typ": "foto", "alt": "",
-   "popis": "Lekníny, bahenní a pobřežní rostliny – s hloubkou výsadby a zimovzdorností."},
-  {"slug": "jezirka-vystavba", "svet": "jezirka", "nazev": "Fólie a stavba jezírka", "foto": "", "foto_typ": "packshot", "alt": "",
-   "popis": "Jezírkové fólie a geotextilie. Jezírko vám můžeme i navrhnout a postavit."},
-
-  {"slug": "teraria", "svet": "teraria", "nazev": "Terária", "foto": "", "foto_typ": "packshot", "alt": "",
-   "popis": "Skleněná terária v různých rozměrech. Terárium na míru postavíme přesně podle prostoru a živočicha."},
-  {"slug": "teraria-osvetleni", "svet": "teraria", "nazev": "Osvětlení a UVB", "foto": "", "foto_typ": "packshot", "alt": "",
-   "popis": "UVB zářivky a LED, spotové a výbojkové žárovky pro pouštní i tropické druhy."},
-  {"slug": "teraria-topeni", "svet": "teraria", "nazev": "Topení a termostaty", "foto": "", "foto_typ": "packshot", "alt": "",
-   "popis": "Topné kabely, podložky a termostaty."},
-  {"slug": "teraria-substraty", "svet": "teraria", "nazev": "Substráty a dekorace", "foto": "", "foto_typ": "packshot", "alt": "",
-   "popis": "Kokosové, pouštní i bioaktivní substráty, kořeny a pozadí."},
-  {"slug": "teraria-krmiva", "svet": "teraria", "nazev": "Krmení a vitamíny", "foto": "", "foto_typ": "packshot", "alt": "",
-   "popis": "Krmiva, vápník a vitamíny pro plazy a obojživelníky."},
-  {"slug": "teraria-vlhkost", "svet": "teraria", "nazev": "Vlhkost a napáječky", "foto": "", "foto_typ": "packshot", "alt": "",
-   "popis": "Mlžicí systémy, rosiče, napáječky a měření teploty a vlhkosti."}
+  {
+    "slug": "morske-ryby",
+    "svet": "morska-akvaristika",
+    "nazev": "Ryby",
+    "foto": "f/morske-ryby.jpg",
+    "foto_typ": "foto",
+    "alt": "Bodlok a čtverzubec v mořském akváriu",
+    "popis": "Ryby do útesových akvárií. U každého druhu najdete velikost v dospělosti, minimální akvárium a s kým se snese.",
+    "plny": "Mořské ryby"
+  },
+  {
+    "slug": "bezobratli",
+    "svet": "morska-akvaristika",
+    "nazev": "Bezobratlí",
+    "foto": "",
+    "foto_typ": "foto",
+    "alt": "",
+    "popis": "Krevety, sasanky a úklidová četa, která drží útes čistý.",
+    "plny": "Mořští bezobratlí"
+  },
+  {
+    "slug": "koraly",
+    "svet": "morska-akvaristika",
+    "nazev": "Korály",
+    "foto": "f/koraly-detail.jpg",
+    "foto_typ": "foto",
+    "alt": "Měkké korály a zoanthusy v mořském akváriu",
+    "popis": "Měkké korály, LPS i SPS – odnože i kolonie. U každého korálu světlo, proudění a náročnost."
+  },
+  {
+    "slug": "morska-akvaria",
+    "svet": "morska-akvaristika",
+    "nazev": "Akvária a sety",
+    "foto": "",
+    "foto_typ": "packshot",
+    "alt": "",
+    "popis": "Kompletní mořské systémy se sumpem a skříní, od nano kostky po útes 300 l. Když rozměr nesedí, postavíme akvárium na míru.",
+    "plny": "Mořská akvária a sety"
+  },
+  {
+    "slug": "morska-technika",
+    "svet": "morska-akvaristika",
+    "nazev": "Technika",
+    "foto": "",
+    "foto_typ": "packshot",
+    "alt": "",
+    "popis": "Osvětlení, proudová čerpadla, odpěňovače, topení, dolévání a dávkovací pumpy. Techniku vám můžeme i nainstalovat.",
+    "plny": "Mořská technika"
+  },
+  {
+    "slug": "morska-sul-a-voda",
+    "svet": "morska-akvaristika",
+    "nazev": "Voda a sůl",
+    "foto": "",
+    "foto_typ": "packshot",
+    "alt": "",
+    "popis": "Mořské soli pro útesová akvária a hotová mořská voda."
+  },
+  {
+    "slug": "morska-pece",
+    "svet": "morska-akvaristika",
+    "nazev": "Testy a doplňky",
+    "foto": "",
+    "foto_typ": "packshot",
+    "alt": "",
+    "popis": "Testy KH, vápníku, dusičnanů a fosfátů, stopové prvky a doplňky pro korály."
+  },
+  {
+    "slug": "morska-krmiva",
+    "svet": "morska-akvaristika",
+    "nazev": "Krmení",
+    "foto": "",
+    "foto_typ": "packshot",
+    "alt": "",
+    "popis": "Granule, vločky, krmiva pro korály a mražené krmivo – mražené jen s osobním odběrem nebo rozvozem po Praze.",
+    "plny": "Krmení pro mořské akvárium"
+  },
+  {
+    "slug": "reverzni-osmoza",
+    "svet": "morska-akvaristika",
+    "nazev": "Reverzní osmóza",
+    "foto": "",
+    "foto_typ": "packshot",
+    "alt": "",
+    "popis": "RO a RO+DI jednotky pro čistou vodu do mořského akvária, náhradní membrány a pryskyřice."
+  },
+  {
+    "slug": "morska-dekorace",
+    "svet": "morska-akvaristika",
+    "nazev": "Dekorace a kameny",
+    "foto": "",
+    "foto_typ": "packshot",
+    "alt": "",
+    "popis": "Aragonitový písek a útesové kameny pro stavbu útesu."
+  },
+  {
+    "slug": "nahradni-dily",
+    "svet": "morska-akvaristika",
+    "nazev": "Náhradní díly",
+    "foto": "",
+    "foto_typ": "packshot",
+    "alt": "",
+    "popis": "Rotory, filtrační hmoty a další díly k technice, kterou prodáváme a servisujeme."
+  },
+  {
+    "slug": "sladkovodni-ryby",
+    "svet": "sladkovodni-akvaristika",
+    "nazev": "Ryby",
+    "foto": "f/terce-rostliny.jpg",
+    "foto_typ": "foto",
+    "alt": "Terčovec mezi rostlinami ve sladkovodním akváriu",
+    "popis": "Terčovci, tetry, sumečci a labyrintky. U každého druhu teplota, pH a velikost hejna.",
+    "plny": "Sladkovodní ryby"
+  },
+  {
+    "slug": "sladkovodni-bezobratli",
+    "svet": "sladkovodni-akvaristika",
+    "nazev": "Bezobratlí",
+    "popis": "Krevety a další bezobratlí do sladkovodních akvárií. U každého druhu parametry vody a s kým se snese.",
+    "foto": "",
+    "alt": "",
+    "foto_typ": "foto",
+    "plny": "Sladkovodní bezobratlí"
+  },
+  {
+    "slug": "rostliny",
+    "svet": "sladkovodni-akvaristika",
+    "nazev": "Rostliny",
+    "foto": "f/rostliny.jpg",
+    "foto_typ": "foto",
+    "alt": "Husté akvarijní rostliny s tetrami",
+    "popis": "Rostliny do popředí, středu i pozadí, epifyty na kořeny a kameny. V květináči i in vitro.",
+    "plny": "Akvarijní rostliny"
+  },
+  {
+    "slug": "sladkovodni-krmiva",
+    "svet": "sladkovodni-akvaristika",
+    "nazev": "Krmení",
+    "foto": "",
+    "foto_typ": "packshot",
+    "alt": "",
+    "popis": "Vločky, granule, tablety pro sumce a krmiva pro krevety.",
+    "plny": "Krmení pro sladkovodní akvárium"
+  },
+  {
+    "slug": "sladkovodni-technika",
+    "svet": "sladkovodni-akvaristika",
+    "nazev": "Technika",
+    "foto": "",
+    "foto_typ": "packshot",
+    "alt": "",
+    "popis": "Vnější a vnitřní filtry, topítka a osvětlení.",
+    "plny": "Sladkovodní technika"
+  },
+  {
+    "slug": "sladkovodni-akvaria",
+    "svet": "sladkovodni-akvaristika",
+    "nazev": "Akvária a sety",
+    "foto": "",
+    "foto_typ": "packshot",
+    "alt": "",
+    "popis": "Akvárijní sety s osvětlením a filtrem, od nano nádrže po akvárium se skříňkou.",
+    "plny": "Sladkovodní akvária a sety"
+  },
+  {
+    "slug": "sladkovodni-pece",
+    "svet": "sladkovodni-akvaristika",
+    "nazev": "Péče o vodu a hnojiva",
+    "foto": "",
+    "foto_typ": "packshot",
+    "alt": "",
+    "popis": "Úpravci vody, bakterie, hnojiva a tekutý uhlík pro rostliny."
+  },
+  {
+    "slug": "sladkovodni-dekorace",
+    "svet": "sladkovodni-akvaristika",
+    "nazev": "Kořeny, kameny a substráty",
+    "foto": "",
+    "foto_typ": "packshot",
+    "alt": "",
+    "popis": "Kořeny, kameny a aktivní substráty pro aquascaping."
+  },
+  {
+    "slug": "jezirkove-ryby",
+    "svet": "jezirka",
+    "nazev": "Ryby",
+    "foto": "",
+    "foto_typ": "foto",
+    "alt": "",
+    "popis": "Koi a další ryby do zahradních jezírek. U každého druhu velikost, potřebný objem a zimování.",
+    "plny": "Jezírkové ryby"
+  },
+  {
+    "slug": "jezirka-filtrace",
+    "svet": "jezirka",
+    "nazev": "Filtrace",
+    "foto": "",
+    "foto_typ": "packshot",
+    "alt": "",
+    "popis": "Tlakové a průtokové filtry a filtrační sety pro čistou vodu v jezírku."
+  },
+  {
+    "slug": "jezirka-vzduchovani",
+    "svet": "jezirka",
+    "nazev": "Vzduchování",
+    "popis": "Vzduchovací kompresory a sety, které dodají kyslík rybám i v létě a udrží otvor v ledu v zimě.",
+    "foto": "",
+    "alt": "",
+    "foto_typ": "packshot"
+  },
+  {
+    "slug": "jezirka-uv",
+    "svet": "jezirka",
+    "nazev": "UV lampy",
+    "popis": "UV-C lampy a předfiltry proti zelené vodě a plovoucím řasám.",
+    "foto": "",
+    "alt": "",
+    "foto_typ": "packshot"
+  },
+  {
+    "slug": "jezirka-pece",
+    "svet": "jezirka",
+    "nazev": "Úprava vody",
+    "foto": "",
+    "foto_typ": "packshot",
+    "alt": "",
+    "popis": "Úprava vody, přípravky proti řasám a bakterie."
+  },
+  {
+    "slug": "jezirka-rostliny",
+    "svet": "jezirka",
+    "nazev": "Rostliny",
+    "foto": "",
+    "foto_typ": "foto",
+    "alt": "",
+    "popis": "Lekníny, bahenní a pobřežní rostliny – s hloubkou výsadby a zimovzdorností.",
+    "plny": "Jezírkové rostliny"
+  },
+  {
+    "slug": "jezirka-prislusenstvi",
+    "svet": "jezirka",
+    "nazev": "Příslušenství",
+    "popis": "Síťky, teploměry, ochranné sítě a další drobnosti pro péči o jezírko.",
+    "foto": "",
+    "alt": "",
+    "foto_typ": "packshot",
+    "plny": "Příslušenství k jezírku"
+  },
+  {
+    "slug": "jezirka-krmiva",
+    "svet": "jezirka",
+    "nazev": "Krmiva",
+    "foto": "",
+    "foto_typ": "packshot",
+    "alt": "",
+    "popis": "Plovoucí tyčinky a granule pro koi a jezírkové ryby.",
+    "plny": "Krmiva pro jezírkové ryby"
+  },
+  {
+    "slug": "jezirka-vystavba",
+    "svet": "jezirka",
+    "nazev": "Fólie, geotextilie a plastová jezírka",
+    "foto": "",
+    "foto_typ": "packshot",
+    "alt": "",
+    "popis": "Jezírkové fólie, geotextilie a plastová jezírka. Jezírko vám můžeme i navrhnout a postavit."
+  },
+  {
+    "slug": "jezirka-vysavace",
+    "svet": "jezirka",
+    "nazev": "Vysavače",
+    "popis": "Kalové vysavače na jarní a podzimní čištění dna jezírka.",
+    "foto": "",
+    "alt": "",
+    "foto_typ": "packshot"
+  },
+  {
+    "slug": "jezirka-cerpadla",
+    "svet": "jezirka",
+    "nazev": "Čerpadla",
+    "foto": "",
+    "foto_typ": "packshot",
+    "alt": "",
+    "popis": "Filtrační a potoková čerpadla pro jezírka všech velikostí.",
+    "plny": "Jezírková čerpadla"
+  },
+  {
+    "slug": "jezirka-skimmery",
+    "svet": "jezirka",
+    "nazev": "Skimmery",
+    "popis": "Hladinové skimmery, které sbírají listí, pyl a nečistoty dřív, než klesnou ke dnu.",
+    "foto": "",
+    "alt": "",
+    "foto_typ": "packshot"
+  },
+  {
+    "slug": "jezirka-fontany",
+    "svet": "jezirka",
+    "nazev": "Fontány",
+    "popis": "Fontánová čerpadla a trysky pro vodní hladinu, která žije.",
+    "foto": "",
+    "alt": "",
+    "foto_typ": "packshot"
+  },
+  {
+    "slug": "jezirka-osvetleni",
+    "svet": "jezirka",
+    "nazev": "Osvětlení",
+    "popis": "LED reflektory a světla pod vodu i na břeh jezírka.",
+    "foto": "",
+    "alt": "",
+    "foto_typ": "packshot",
+    "plny": "Osvětlení jezírka"
+  },
+  {
+    "slug": "jezirka-dekorace",
+    "svet": "jezirka",
+    "nazev": "Dekorace",
+    "popis": "Chrliče, plovoucí dekorace a ozdoby k jezírku.",
+    "foto": "",
+    "alt": "",
+    "foto_typ": "packshot",
+    "plny": "Dekorace k jezírku"
+  },
+  {
+    "slug": "jezirka-krmitka",
+    "svet": "jezirka",
+    "nazev": "Krmítka",
+    "popis": "Automatická krmítka pro jezírkové ryby, když jste na dovolené.",
+    "foto": "",
+    "alt": "",
+    "foto_typ": "packshot"
+  },
+  {
+    "slug": "jezirka-solarni",
+    "svet": "jezirka",
+    "nazev": "Solární technika",
+    "popis": "Solární čerpadla, fontány a vzduchování bez přívodu elektřiny.",
+    "foto": "",
+    "alt": "",
+    "foto_typ": "packshot"
+  },
+  {
+    "slug": "teraria",
+    "svet": "teraria",
+    "nazev": "Terária",
+    "foto": "",
+    "foto_typ": "packshot",
+    "alt": "",
+    "popis": "Skleněná terária v různých rozměrech. Terárium na míru postavíme přesně podle prostoru a živočicha."
+  },
+  {
+    "slug": "teraria-krmiva",
+    "svet": "teraria",
+    "nazev": "Krmiva",
+    "foto": "",
+    "foto_typ": "packshot",
+    "alt": "",
+    "popis": "Krmiva, sušený hmyz, vápník a vitamíny pro plazy a obojživelníky.",
+    "plny": "Krmiva pro terarijní zvířata"
+  },
+  {
+    "slug": "teraria-topeni",
+    "svet": "teraria",
+    "nazev": "Topení",
+    "foto": "",
+    "foto_typ": "packshot",
+    "alt": "",
+    "popis": "Topné kabely, podložky, keramické žárovky a termostaty."
+  },
+  {
+    "slug": "teraria-prislusenstvi",
+    "svet": "teraria",
+    "nazev": "Příslušenství",
+    "popis": "Teploměry, vlhkoměry, pinzety, háky a další pomůcky pro chov.",
+    "foto": "",
+    "alt": "",
+    "foto_typ": "packshot",
+    "plny": "Příslušenství k teráriu"
+  },
+  {
+    "slug": "teraria-dekorace",
+    "svet": "teraria",
+    "nazev": "Dekorace",
+    "popis": "Jeskyně, úkryty, umělé skály, rostliny a liány.",
+    "foto": "",
+    "alt": "",
+    "foto_typ": "packshot",
+    "plny": "Dekorace do terária"
+  },
+  {
+    "slug": "teraria-substraty",
+    "svet": "teraria",
+    "nazev": "Podloží",
+    "foto": "",
+    "foto_typ": "packshot",
+    "alt": "",
+    "popis": "Kokosové, pouštní i bioaktivní substráty, kůra a písek."
+  },
+  {
+    "slug": "teraria-osvetleni",
+    "svet": "teraria",
+    "nazev": "Osvětlení",
+    "foto": "",
+    "foto_typ": "packshot",
+    "alt": "",
+    "popis": "UVB zářivky a LED, spotové a výbojkové žárovky pro pouštní i tropické druhy.",
+    "plny": "Osvětlení terária"
+  },
+  {
+    "slug": "teraria-filtry",
+    "svet": "teraria",
+    "nazev": "Filtry",
+    "popis": "Filtry do aquaterárií a želvárií.",
+    "foto": "",
+    "alt": "",
+    "foto_typ": "packshot"
+  },
+  {
+    "slug": "teraria-rostliny",
+    "svet": "teraria",
+    "nazev": "Rostliny",
+    "popis": "Živé rostliny do pralesních terárií – tilandsie, bromélie a popínavky.",
+    "foto": "",
+    "alt": "",
+    "foto_typ": "foto",
+    "plny": "Rostliny do terária"
+  },
+  {
+    "slug": "teraria-stolky",
+    "svet": "teraria",
+    "nazev": "Stolky a skříňky pod terárium",
+    "popis": "Pevné stolky a skříňky, které unesou terárium i s vybavením.",
+    "foto": "",
+    "alt": "",
+    "foto_typ": "packshot"
+  },
+  {
+    "slug": "teraria-faunaboxy",
+    "svet": "teraria",
+    "nazev": "Faunaboxy",
+    "popis": "Plastové faunaboxy pro přepravu, karanténu a chov hmyzu.",
+    "foto": "",
+    "alt": "",
+    "foto_typ": "packshot"
+  },
+  {
+    "slug": "teraria-vlhkost",
+    "svet": "teraria",
+    "nazev": "Rosicí zařízení a mlhovače",
+    "foto": "",
+    "foto_typ": "packshot",
+    "alt": "",
+    "popis": "Mlžicí systémy, rosiče a mlhovače pro tropická terária."
+  },
+  {
+    "slug": "teraria-cerpadla",
+    "svet": "teraria",
+    "nazev": "Čerpadla",
+    "popis": "Malá čerpadla pro vodopády, aquaterária a napáječky.",
+    "foto": "",
+    "alt": "",
+    "foto_typ": "packshot",
+    "plny": "Terarijní čerpadla"
+  },
+  {
+    "slug": "teraria-pozadi",
+    "svet": "teraria",
+    "nazev": "Pozadí a tapety",
+    "popis": "Korková, 3D a fotografická pozadí do terária.",
+    "foto": "",
+    "alt": "",
+    "foto_typ": "packshot"
+  },
+  {
+    "slug": "teraria-koreny",
+    "svet": "teraria",
+    "nazev": "Kořeny",
+    "popis": "Korkové větve, mopani a liány na šplhání.",
+    "foto": "",
+    "alt": "",
+    "foto_typ": "packshot"
+  },
+  {
+    "slug": "teraria-krmny-hmyz",
+    "svet": "teraria",
+    "nazev": "Krmný hmyz",
+    "popis": "Živí cvrčci, švábi a larvy – jen osobní odběr nebo rozvoz po Praze.",
+    "foto": "",
+    "alt": "",
+    "foto_typ": "foto"
+  }
 ]

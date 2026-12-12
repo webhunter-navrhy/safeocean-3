@@ -167,7 +167,7 @@ def main():
                      ("ziva", False), ("mrazene", False), ("stitek", ""), ("kratky_popis", ""), ("popis", "")):
             p.setdefault(k, v)
     for k in data.get("kategorie", []):
-        for kl, v in (("kratce", ""), ("foto", ""), ("foto_typ", "foto"), ("alt", "")):
+        for kl, v in (("kratce", ""), ("plny", ""), ("foto", ""), ("foto_typ", "foto"), ("alt", "")):
             k.setdefault(kl, v)
     svety = data.get("svety", [])
     svet_podle = {s["slug"]: s for s in svety}

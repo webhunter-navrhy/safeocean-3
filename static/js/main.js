@@ -471,3 +471,11 @@
     });
   }
 })();
+
+/* 12. 12.: na mobilu posunout lištu světů tak, aby byl aktivní svět vidět */
+(function () {
+  var l = document.querySelector('.svety-nav__in'), a = l && l.querySelector('.sn__a[aria-current]');
+  if (!l || !a || l.scrollWidth <= l.clientWidth) return;
+  var r = a.getBoundingClientRect(), rl = l.getBoundingClientRect();
+  l.scrollLeft = Math.max(0, l.scrollLeft + r.left - rl.left - (rl.width - r.width) / 2);
+})();

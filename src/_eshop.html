@@ -4,7 +4,7 @@
 <div class="lista lista--eshop">
   <div class="wrap lista__in">
     <a class="lista__zpet" href="{{ url('') }}"><span aria-hidden="true">←</span> Safe Ocean · akvária a&nbsp;terária na&nbsp;míru</a>
-    <p class="lista__kontakt"><span class="lista__info">Osobní odběr Praha&nbsp;5 · poradíme</span><a href="tel:{{ tel }}">{{ site.kontakt.telefon }}</a></p>
+    <p class="lista__kontakt"><span class="lista__info">Osobní odběr v&nbsp;Praze · poradíme</span><a href="tel:{{ tel }}">{{ site.kontakt.telefon }}</a></p>
   </div>
 </div>
 <header class="hlavicka hlavicka--eshop" data-hlavicka>
@@ -26,15 +26,17 @@
     </a>
     <button class="burger" type="button" aria-expanded="false" aria-controls="mobmenu"><span></span><span></span><span class="sr">Menu</span></button>
   </div>
+  {% set akt_svet = akt_svet if akt_svet is defined else ((cesta.split('/')[1]) if cesta and cesta.count('/') >= 2 else '') %}
+  {% set akt_kat = akt_kat if akt_kat is defined else '' %}
   <nav class="svety-nav" aria-label="Sortiment">
     <ul class="wrap svety-nav__in">
       {% for s in data.svety %}
       <li class="sn">
-        <a class="sn__a" href="{{ url('eshop/' ~ s.slug) }}"{% if cesta and cesta.startswith('eshop/' ~ s.slug ~ '/') %} aria-current="page"{% endif %}>{{ s.nazev }}<svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="m2 3.5 3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a>
+        <a class="sn__a" href="{{ url('eshop/' ~ s.slug) }}"{% if akt_svet == s.slug %} aria-current="{{ 'page' if not akt_kat else 'true' }}"{% endif %}>{{ s.nazev }}<svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="m2 3.5 3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a>
         <div class="sn__panel">
           <div class="wrap sn__panel-in">
             <ul class="sn__kat">
-              {% for k in s.kategorie %}<li><a href="{{ url('eshop/' ~ s.slug ~ '/' ~ k.slug) }}">{{ k.nazev }}<span>{{ k.produkty|length }}</span></a></li>{% endfor %}
+              {% for k in s.kategorie %}<li><a href="{{ url('eshop/' ~ s.slug ~ '/' ~ k.slug) }}"{% if akt_svet == s.slug and akt_kat == k.slug %} aria-current="page"{% endif %}>{{ k.nazev }}<span>{{ k.produkty|length }}</span></a></li>{% endfor %}
             </ul>
             <a class="sn__foto" href="{{ url('eshop/' ~ s.slug) }}">
               {% if s.foto %}{{ img(s.foto, alt="", sizes="320px", eager=False) }}{% endif %}
@@ -57,11 +59,11 @@
     <ul class="mm">
       {% for s in data.svety %}
       <li>
-        <details class="mm__svet">
+        <details class="mm__svet"{% if akt_svet == s.slug %} open{% endif %}>
           <summary>{{ s.nazev }}<svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="m4 2 4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></summary>
           <ul class="mm__kat">
-            <li><a href="{{ url('eshop/' ~ s.slug) }}"><b>Vše: {{ s.nazev|lower }}</b></a></li>
-            {% for k in s.kategorie %}<li><a href="{{ url('eshop/' ~ s.slug ~ '/' ~ k.slug) }}">{{ k.nazev }}<span>{{ k.produkty|length }}</span></a></li>{% endfor %}
+            <li><a href="{{ url('eshop/' ~ s.slug) }}"{% if akt_svet == s.slug and not akt_kat %} aria-current="page"{% endif %}><b>Vše: {{ s.nazev|lower }}</b></a></li>
+            {% for k in s.kategorie %}<li><a href="{{ url('eshop/' ~ s.slug ~ '/' ~ k.slug) }}"{% if akt_svet == s.slug and akt_kat == k.slug %} aria-current="page"{% endif %}>{{ k.nazev }}<span>{{ k.produkty|length }}</span></a></li>{% endfor %}
           </ul>
         </details>
       </li>
@@ -86,7 +88,7 @@
     <div class="paticka__horni paticka__horni--eshop">
       <div class="paticka__znacka">
         <a href="{{ url('eshop') }}" class="znacka znacka--svetla"><img src="{{ base }}img/logo-noc.svg" alt="" width="30" height="46" loading="lazy"><span class="znacka__text">Safe Ocean</span><span class="znacka__eshop">e-shop</span></a>
-        <p>{{ "E-shop pro akvaristy a teraristy. Živé zboží s osobním odběrem v Praze 5 nebo rozvozem po Praze."|cz }}</p>
+        <p>{{ "E-shop pro akvaristy a teraristy. Živé zboží s osobním odběrem v Praze nebo rozvozem po Praze."|cz }}</p>
         <p class="paticka__kontakt"><a href="tel:{{ tel }}">{{ site.kontakt.telefon }}</a><br><a href="mailto:{{ site.kontakt.email }}">{{ site.kontakt.email }}</a><br>{{ site.kontakt.adresa.ulice }}<br>{{ site.kontakt.adresa.psc }} {{ site.kontakt.adresa.mesto }}</p>
       </div>
       {% for s in data.svety %}

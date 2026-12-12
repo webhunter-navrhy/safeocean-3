@@ -1,9 +1,11 @@
 {% extends "_eshop.html" %}
 {% set k = p.kategorie %}
-{% set titulek = p.nazev ~ (" (" ~ p.latin ~ ")" if p.latin else "") ~ " – " ~ (k.kratce or k.nazev) ~ " | E-shop Safe Ocean" %}
+{% set titulek = p.nazev ~ (" (" ~ p.latin ~ ")" if p.latin else "") ~ " – " ~ (k.plny or k.nazev) ~ " | E-shop Safe Ocean" %}
 {% set popis = p.kratky_popis or k.popis %}
 {% set cesta = "eshop/produkt/" ~ p.slug ~ "/" %}
 {% set sv = p.svet %}
+{% set akt_svet = sv.slug %}
+{% set akt_kat = k.slug %}
 {% set packshot = p.foto_typ == 'packshot' %}
 {% set v0 = p.varianty[0] if p.varianty else none %}
 {% set cena0 = p._cena0 %}
@@ -61,12 +63,12 @@
       </form>
       <ul class="produkt__body">
         {% if p.ziva %}
-        <li><span><b>Živé zboží:</b> {{ "osobní odběr v Praze 5 nebo rozvoz po Praze v termostatickém boxu. Poštou neposíláme."|cz }} <a href="{{ url('eshop/doprava-a-platba') }}#zive">Více</a></span></li>
+        <li><span><b>Živé zboží:</b> {{ "osobní odběr v Praze nebo rozvoz po Praze v termostatickém boxu. Poštou neposíláme."|cz }} <a href="{{ url('eshop/doprava-a-platba') }}#zive">Více</a></span></li>
         <li><span><b>Před nákupem poradíme,</b> {{ ("jestli se druh hodí k vašim obyvatelům a do vašeho " ~ ("jezírka." if sv.slug == "jezirka" else "akvária."))|cz }}</span></li>
         {% elif p.mrazene %}
-        <li><span><b>Mražené krmivo:</b> {{ "osobní odběr v Praze 5 nebo rozvoz po Praze, nerozmrazujeme."|cz }} <a href="{{ url('eshop/doprava-a-platba') }}">Doprava</a></span></li>
+        <li><span><b>Mražené krmivo:</b> {{ "osobní odběr v Praze nebo rozvoz po Praze, nerozmrazujeme."|cz }} <a href="{{ url('eshop/doprava-a-platba') }}">Doprava</a></span></li>
         {% else %}
-        <li><span><b>Doprava:</b> {{ "Zásilkovna, PPL nebo osobní odběr v Praze 5."|cz }} <a href="{{ url('eshop/doprava-a-platba') }}">Ceny dopravy</a></span></li>
+        <li><span><b>Doprava:</b> {{ "Zásilkovna, PPL nebo osobní odběr v Praze."|cz }} <a href="{{ url('eshop/doprava-a-platba') }}">Ceny dopravy</a></span></li>
         {% endif %}
         {% if k.slug in ["morska-akvaria", "morska-technika", "sladkovodni-akvaria", "sladkovodni-technika", "reverzni-osmoza"] %}<li><span><b>Instalace:</b> {{ "techniku i akvárium vám můžeme zapojit a nastavit."|cz }} <a href="{{ url('servis') }}">Servis</a></span></li>
         {% elif k.slug in ["jezirka-filtrace", "jezirka-cerpadla", "jezirka-vystavba"] %}<li><span><b>Stavba jezírka:</b> {{ "jezírko vám navrhneme, postavíme i zapojíme techniku."|cz }} <a href="{{ url('kontakt') }}">Napište nám</a></span></li>

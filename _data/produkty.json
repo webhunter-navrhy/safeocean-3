@@ -3676,7 +3676,7 @@
   "nazev": "Kreveta Red Cherry",
   "latin": "Neocaridina davidi",
   "znacka": "",
-  "kat": "sladkovodni-ryby",
+  "kat": "sladkovodni-bezobratli",
   "podkat": "Krevety",
   "cena": 45,
   "cena_zdroj": "https://www.hornbach.cz/p/neocaridina-chery-shrimp-1-cm/8573013/",
@@ -3734,7 +3734,7 @@
   "nazev": "Kreveta Amano",
   "latin": "Caridina multidentata",
   "znacka": "",
-  "kat": "sladkovodni-ryby",
+  "kat": "sladkovodni-bezobratli",
   "podkat": "Krevety",
   "cena": 73,
   "cena_zdroj": "https://www.hornbach.cz/p/caridina-japonica-2-cm-caridina-japonicakreveta/8573010/",
@@ -4995,7 +4995,7 @@
   "nazev": "Bitron C",
   "latin": "",
   "znacka": "Oase",
-  "kat": "jezirka-filtrace",
+  "kat": "jezirka-uv",
   "podkat": "UV-C předfiltry",
   "cena": 13344,
   "cena_zdroj": "https://www.jezirka.cz/produkt/bitron-c-24-w",
@@ -5149,7 +5149,7 @@
   "nazev": "AquaOxy 2500",
   "latin": "",
   "znacka": "Oase",
-  "kat": "jezirka-cerpadla",
+  "kat": "jezirka-vzduchovani",
   "podkat": "Vzduchovací kompresory",
   "cena": 5083,
   "cena_zdroj": "https://www.jezirka.cz/produkt/aquaoxy-2500",
@@ -6248,7 +6248,7 @@
   "nazev": "Přírodní korkové pozadí",
   "latin": "",
   "znacka": "ReptiZoo",
-  "kat": "teraria-substraty",
+  "kat": "teraria-pozadi",
   "podkat": "Pozadí",
   "cena": 141,
   "cena_zdroj": "https://www.akva-exo.cz/detail/teraristika/dekorace/pozadi/17078/",
@@ -6457,7 +6457,7 @@
   "nazev": "Teploměr a vlhkoměr LCD s alarmem",
   "latin": "",
   "znacka": "Repti Planet",
-  "kat": "teraria-vlhkost",
+  "kat": "teraria-prislusenstvi",
   "podkat": "Teploměry a vlhkoměry",
   "cena": 319,
   "cena_zdroj": "https://www.akva-exo.cz/detail/teraristika/merici-pristroje/teplomery-vlhkomery/16660/",
@@ -6496,6 +6496,2210 @@
   ],
   "foto_zdroj": "https://www.akva-exo.cz/obrazky/large/16660-1.jpg",
   "foto_autor": "Repti Planet",
+  "foto_licence": "produktová fotografie výrobce/prodejce",
+  "ziva": false,
+  "mrazene": false,
+  "stitek": "",
+  "foto_typ": "packshot"
+ },
+ {
+  "slug": "exo-terra-reptile-cave-xl",
+  "nazev": "Reptile Cave, extra velká",
+  "latin": "",
+  "znacka": "Exo Terra",
+  "kat": "teraria-dekorace",
+  "podkat": "Jeskyně a úkryty",
+  "cena": 434,
+  "cena_zdroj": "https://www.akva-exo.cz/detail/teraristika/dekorace/ukryty/13371/",
+  "varianty": [],
+  "kratky_popis": "Úkryt z tvrdé pryskyřice ve tvaru skalní jeskyně pro plazy a obojživelníky.",
+  "popis": "Jeskyně napodobuje přírodní skálu a vzhledem zapadne do pouštního i tropického terária. Zvíře se do ní stáhne, když potřebuje klid, což omezuje stres při chovu. Plochý spodek drží jeskyni stabilně na substrátu, takže se nepřevrací ani pod větším zvířetem. Vstupní otvor má 8,5 × 5,5 cm, velikost XL se hodí pro dospělé gekony, agamy nebo menší hady.",
+  "parametry": [
+   [
+    "Rozměry (š × h × v)",
+    "25 × 28 × 10 cm"
+   ],
+   [
+    "Vstupní otvor",
+    "8,5 × 5,5 cm"
+   ],
+   [
+    "Velikost",
+    "extra velká (XL)"
+   ],
+   [
+    "Vzhled",
+    "přírodní skála"
+   ],
+   [
+    "Použití",
+    "pouštní i tropická terária"
+   ]
+  ],
+  "pece": [],
+  "foto": [
+   "produkty/exo-terra-reptile-cave-xl.jpg"
+  ],
+  "foto_zdroj": "https://www.akva-exo.cz/obrazky/large/13371-1.jpg",
+  "foto_autor": "Exo Terra",
+  "foto_licence": "produktová fotografie výrobce/prodejce",
+  "ziva": false,
+  "mrazene": false,
+  "stitek": "",
+  "foto_typ": "packshot"
+ },
+ {
+  "slug": "repti-planet-liana-s-mechem",
+  "nazev": "Liána s mechem",
+  "latin": "",
+  "znacka": "Repti Planet",
+  "kat": "teraria-dekorace",
+  "podkat": "Liány a umělé rostliny",
+  "cena": 229,
+  "cena_zdroj": "https://www.akva-exo.cz/detail/teraristika/dekorace/plastove-rostliny/14678/",
+  "varianty": [
+   {
+    "nazev": "200 × 1 cm",
+    "cena": 229
+   },
+   {
+    "nazev": "200 × 2 cm",
+    "cena": 289
+   }
+  ],
+  "kratky_popis": "Umělá ohebná liána o délce 2 m, potažená imitací mechu.",
+  "popis": "Liána má uvnitř drát, takže ji lze ohnout do oblouků, smyček nebo spirál a upevnit mezi stěny terária. Povrch napodobuje mech a je voděodolný, nevadí mu tedy rosení ani vysoká vlhkost. Slouží jako lezecká trasa pro stromové plazy a obojživelníky a dá se kombinovat s dalšími liánami. Vyrábí se ve dvou tloušťkách, 1 a 2 cm.",
+  "parametry": [
+   [
+    "Délka",
+    "200 cm"
+   ],
+   [
+    "Průměr",
+    "1 cm nebo 2 cm"
+   ],
+   [
+    "Materiál",
+    "umělý, voděodolný"
+   ],
+   [
+    "Tvarování",
+    "ohebná, drží tvar"
+   ],
+   [
+    "Použití",
+    "stromoví plazi a obojživelníci"
+   ]
+  ],
+  "pece": [],
+  "foto": [
+   "produkty/repti-planet-liana-s-mechem.jpg"
+  ],
+  "foto_zdroj": "https://www.akva-exo.cz/obrazky/large/14678-2.jpg",
+  "foto_autor": "Repti Planet",
+  "foto_licence": "produktová fotografie výrobce/prodejce",
+  "ziva": false,
+  "mrazene": false,
+  "stitek": "",
+  "foto_typ": "packshot"
+ },
+ {
+  "slug": "lucky-reptile-nano-clean",
+  "nazev": "Nano Clean",
+  "latin": "",
+  "znacka": "Lucky Reptile",
+  "kat": "teraria-filtry",
+  "podkat": "Vnitřní filtry",
+  "cena": 561,
+  "cena_zdroj": "https://www.akva-exo.cz/detail/teraristika/filtry/12011/",
+  "varianty": [],
+  "kratky_popis": "Malý vnitřní filtr pro vodní části terárií a želvária do 25 litrů.",
+  "popis": "Filtr je určený pro malé nádrže s vodními želvami a dalšími plazy nebo obojživelníky, kteří žijí ve vodě. Při příkonu 1,7 W přečerpá až 210 litrů za hodinu. Vodu nasává přes houbu, která zachytí nečistoty, a lze jej umístit i do mělké vodní plochy. Kompaktní tělo se ke stěně připevňuje přísavkami.",
+  "parametry": [
+   [
+    "Průtok",
+    "max. 210 l/h"
+   ],
+   [
+    "Příkon",
+    "1,7 W"
+   ],
+   [
+    "Objem nádrže",
+    "do 25 l"
+   ],
+   [
+    "Typ",
+    "vnitřní, s filtrační houbou"
+   ],
+   [
+    "Kód výrobce",
+    "NC-25"
+   ],
+   [
+    "EAN",
+    "4040483627512"
+   ]
+  ],
+  "pece": [],
+  "foto": [
+   "produkty/lucky-reptile-nano-clean.jpg"
+  ],
+  "foto_zdroj": "https://lucky-reptile.de/media/image/16/af/26/62751-NanoClean-Produkt01.jpg",
+  "foto_autor": "Lucky Reptile",
+  "foto_licence": "produktová fotografie výrobce/prodejce",
+  "ziva": false,
+  "mrazene": false,
+  "stitek": "",
+  "foto_typ": "packshot"
+ },
+ {
+  "slug": "eheim-miniflat",
+  "nazev": "MiniFlat",
+  "latin": "",
+  "znacka": "EHEIM",
+  "kat": "teraria-filtry",
+  "podkat": "Vnitřní filtry",
+  "cena": 459,
+  "cena_zdroj": "https://www.akva-exo.cz/detail/teraristika/filtry/13626/",
+  "varianty": [],
+  "kratky_popis": "Plochý vnitřní filtr pro terária a paludária s mělkou vodní plochou.",
+  "popis": "MiniFlat je stavěný nízko, takže pracuje i tam, kde je vody jen málo, například v paludáriu nebo ve vodní části akvaterária. Průtok je až 300 litrů za hodinu a příkon 5 W. Filtr se upevňuje přísavkami ke dnu nebo ke stěně, vodu nasává spodní mřížkou a vrací ji výstupem nahoře. Hodí se i pro menší želvária s mělkou vodou.",
+  "parametry": [
+   [
+    "Průtok",
+    "max. 300 l/h"
+   ],
+   [
+    "Příkon",
+    "5 W"
+   ],
+   [
+    "Typ",
+    "vnitřní, plochá konstrukce"
+   ],
+   [
+    "Upevnění",
+    "přísavky"
+   ],
+   [
+    "Použití",
+    "terária a paludária s mělkou vodou"
+   ]
+  ],
+  "pece": [],
+  "foto": [
+   "produkty/eheim-miniflat.jpg"
+  ],
+  "foto_zdroj": "https://www.akva-exo.cz/obrazky/large/13626-1.jpg",
+  "foto_autor": "EHEIM",
+  "foto_licence": "produktová fotografie výrobce/prodejce",
+  "ziva": false,
+  "mrazene": false,
+  "stitek": "",
+  "foto_typ": "packshot"
+ },
+ {
+  "slug": "exo-terra-repti-flo-200",
+  "nazev": "Repti Flo 200",
+  "latin": "",
+  "znacka": "Exo Terra",
+  "kat": "teraria-cerpadla",
+  "podkat": "Oběhová čerpadla",
+  "cena": 236,
+  "cena_zdroj": "https://www.akva-exo.cz/detail/teraristika/cerpadla/4063/",
+  "varianty": [],
+  "kratky_popis": "Malé ponorné čerpadlo pro vodopády, potůčky a oběh vody v teráriu.",
+  "popis": "Čerpadlo je plně ponorné a má bezúdržbový motor s příkonem 2,6 W. Zvedne vodu do výšky až 40 cm a přečerpá maximálně 150 litrů za hodinu. Používá se pro vodopády a potůčky v teráriích nebo pro oběh vody v paludáriu, kde zlepšuje okysličování. Pasuje také jako náhradní čerpadlo do vodopádů Exo Terra Waterfall všech velikostí.",
+  "parametry": [
+   [
+    "Napětí",
+    "230 V"
+   ],
+   [
+    "Příkon",
+    "2,6 W"
+   ],
+   [
+    "Průtok",
+    "max. 150 l/h"
+   ],
+   [
+    "Výtlačná výška",
+    "max. 40 cm"
+   ],
+   [
+    "Provedení",
+    "ponorné, pro vnitřní použití"
+   ],
+   [
+    "Kód výrobce",
+    "PT2090"
+   ]
+  ],
+  "pece": [],
+  "foto": [
+   "produkty/exo-terra-repti-flo-200.jpg"
+  ],
+  "foto_zdroj": "https://b3248251.assetcdn.net/2.0/3248251/wp-content/uploads/PT2090_01.jpg",
+  "foto_autor": "Exo Terra",
+  "foto_licence": "produktová fotografie výrobce/prodejce",
+  "ziva": false,
+  "mrazene": false,
+  "stitek": "",
+  "foto_typ": "packshot"
+ },
+ {
+  "slug": "eheim-compacton-300",
+  "nazev": "compactON 300",
+  "latin": "",
+  "znacka": "EHEIM",
+  "kat": "teraria-cerpadla",
+  "podkat": "Oběhová čerpadla",
+  "cena": 594,
+  "cena_zdroj": "https://www.akva-exo.cz/detail/teraristika/cerpadla/13617/",
+  "varianty": [],
+  "kratky_popis": "Kompaktní čerpadlo s nastavitelným průtokem 170–300 l/h.",
+  "popis": "Čerpadlo měří jen 3 × 7,2 × 6,2 cm, takže se schová za dekoraci ve vodní části terária nebo pod vodopád. Průtok lze plynule nastavit od 170 do 300 litrů za hodinu, výtlačná výška je 0,6 m a příkon 7 W. K čerpadlu se dodává sací koš, závitová spojka a robustní přísavky. Materiál snese i mořskou vodu.",
+  "parametry": [
+   [
+    "Průtok",
+    "170–300 l/h, nastavitelný"
+   ],
+   [
+    "Výtlačná výška",
+    "0,6 m"
+   ],
+   [
+    "Příkon",
+    "7 W"
+   ],
+   [
+    "Rozměry (š × v × h)",
+    "3 × 7,2 × 6,2 cm"
+   ],
+   [
+    "Průměr hadice",
+    "12 mm"
+   ],
+   [
+    "Příslušenství",
+    "sací koš, závitová spojka, přísavky"
+   ]
+  ],
+  "pece": [],
+  "foto": [
+   "produkty/eheim-compacton-300.jpg"
+  ],
+  "foto_zdroj": "https://www.akva-exo.cz/obrazky/large/13617-1.jpg",
+  "foto_autor": "EHEIM",
+  "foto_licence": "produktová fotografie výrobce/prodejce",
+  "ziva": false,
+  "mrazene": false,
+  "stitek": "",
+  "foto_typ": "packshot"
+ },
+ {
+  "slug": "exo-terra-faunarium",
+  "nazev": "Faunarium",
+  "latin": "",
+  "znacka": "Exo Terra",
+  "kat": "teraria-faunaboxy",
+  "podkat": "Faunaboxy",
+  "cena": 112,
+  "cena_zdroj": "https://www.akva-exo.cz/detail/teraristika/plasvove-prenosky/1547/",
+  "varianty": [
+   {
+    "nazev": "16 × 9 × 14 cm",
+    "cena": 112
+   },
+   {
+    "nazev": "21 × 13 × 16 cm",
+    "cena": 189
+   },
+   {
+    "nazev": "30 × 19 × 20 cm",
+    "cena": 308
+   },
+   {
+    "nazev": "33 × 19 × 25 cm",
+    "cena": 422
+   }
+  ],
+  "kratky_popis": "Průhledný plastový box s větraným víkem pro přepravu i krátkodobý chov.",
+  "popis": "Faunarium slouží k přepravě zvířat, karanténě, odchovu mláďat nebo chovu krmného hmyzu. Víko má větrací štěrbiny, uzavíratelný otvor pro krmení a sklopné držadlo. Tělo z čirého plastu umožňuje zvíře sledovat bez otevírání. Vyrábí se ve čtyřech velikostech od mini po velkou.",
+  "parametry": [
+   [
+    "Materiál",
+    "čirý plast"
+   ],
+   [
+    "Víko",
+    "větrané, s krmným otvorem"
+   ],
+   [
+    "Držadlo",
+    "sklopné"
+   ],
+   [
+    "Velikosti",
+    "mini, malá, střední, velká"
+   ],
+   [
+    "Kód výrobce",
+    "PT2250 / PT2255 / PT2260 / PT2265"
+   ]
+  ],
+  "pece": [],
+  "foto": [
+   "produkty/exo-terra-faunarium.jpg"
+  ],
+  "foto_zdroj": "https://b3248251.assetcdn.net/2.0/3248251/wp-content/uploads/PT2255_01.jpg",
+  "foto_autor": "Exo Terra",
+  "foto_licence": "produktová fotografie výrobce/prodejce",
+  "ziva": false,
+  "mrazene": false,
+  "stitek": "",
+  "foto_typ": "packshot"
+ },
+ {
+  "slug": "repti-planet-chovny-box",
+  "nazev": "Chovný box",
+  "latin": "",
+  "znacka": "Repti Planet",
+  "kat": "teraria-faunaboxy",
+  "podkat": "Faunaboxy",
+  "cena": 199,
+  "cena_zdroj": "https://www.akva-exo.cz/detail/teraristika/plasvove-prenosky/14680/",
+  "varianty": [
+   {
+    "nazev": "20,5 cm",
+    "cena": 199
+   },
+   {
+    "nazev": "26 cm",
+    "cena": 299
+   }
+  ],
+  "kratky_popis": "Stohovatelný přepravní a chovný box s bočními krmnými dvířky.",
+  "popis": "Box je určený pro přepravu terarijních zvířat i pro chov krmného hmyzu. Krmná dvířka jsou na boku, takže zůstávají přístupná i ve chvíli, kdy jsou boxy postavené na sobě. Větrací otvory jsou na bocích i na víku a velká horní dvířka usnadňují čištění. Tělo je z čirého pevného plastu, který zabraňuje úniku zvířat.",
+  "parametry": [
+   [
+    "Materiál",
+    "čirý pevný plast"
+   ],
+   [
+    "Krmná dvířka",
+    "boční"
+   ],
+   [
+    "Horní dvířka",
+    "velká, pro přístup a čištění"
+   ],
+   [
+    "Větrání",
+    "boky a víko"
+   ],
+   [
+    "Stohování",
+    "ano"
+   ]
+  ],
+  "pece": [],
+  "foto": [
+   "produkty/repti-planet-chovny-box.jpg"
+  ],
+  "foto_zdroj": "https://www.akva-exo.cz/obrazky/large/14680-1.jpg",
+  "foto_autor": "Repti Planet",
+  "foto_licence": "produktová fotografie výrobce/prodejce",
+  "ziva": false,
+  "mrazene": false,
+  "stitek": "",
+  "foto_typ": "packshot"
+ },
+ {
+  "slug": "lucky-reptile-opuwa-wood",
+  "nazev": "Opuwa Wood",
+  "latin": "",
+  "znacka": "Lucky Reptile",
+  "kat": "teraria-koreny",
+  "podkat": "Kořeny a dřeva",
+  "cena": 121,
+  "cena_zdroj": "https://www.akva-exo.cz/detail/teraristika/dekorace/vetve-dreva/12013/",
+  "varianty": [
+   {
+    "nazev": "10–30 cm",
+    "cena": 121
+   },
+   {
+    "nazev": "15–40 cm",
+    "cena": 185
+   }
+  ],
+  "kratky_popis": "Přírodní kusy suchého dřeva z Namibie pro pouštní i tropická terária.",
+  "popis": "Dřevo pochází z oblasti Opuwo v severní Namibii a má světlou, vyschlou strukturu. Každý kus je originál, tvar a velikost se v rámci rozměrového rozpětí liší. Slouží jako dekorace, místo k vyhřívání nebo úkryt v pouštních i tropických teráriích. Před vložením do terária stačí dřevo opláchnout horkou vodou.",
+  "parametry": [
+   [
+    "Materiál",
+    "přírodní dřevo"
+   ],
+   [
+    "Původ",
+    "Namibie"
+   ],
+   [
+    "Délka",
+    "10–30 cm nebo 15–40 cm"
+   ],
+   [
+    "Tvar",
+    "každý kus jiný"
+   ],
+   [
+    "Použití",
+    "pouštní i tropická terária"
+   ]
+  ],
+  "pece": [],
+  "foto": [
+   "produkty/lucky-reptile-opuwa-wood.jpg"
+  ],
+  "foto_zdroj": "https://www.akva-exo.cz/obrazky/large/12013-1.jpg",
+  "foto_autor": "Lucky Reptile",
+  "foto_licence": "produktová fotografie výrobce/prodejce",
+  "ziva": false,
+  "mrazene": false,
+  "stitek": "",
+  "foto_typ": "packshot"
+ },
+ {
+  "slug": "repti-planet-korkova-vetev",
+  "nazev": "Korková větev",
+  "latin": "",
+  "znacka": "Repti Planet",
+  "kat": "teraria-koreny",
+  "podkat": "Korek",
+  "cena": 169,
+  "cena_zdroj": "https://www.akva-exo.cz/detail/teraristika/dekorace/vetve-dreva/17623/",
+  "varianty": [
+   {
+    "nazev": "S, 15–30 cm",
+    "cena": 169
+   },
+   {
+    "nazev": "M, 30–60 cm",
+    "cena": 329
+   },
+   {
+    "nazev": "L, 60–90 cm",
+    "cena": 499
+   },
+   {
+    "nazev": "XL, 90–120 cm",
+    "cena": 778
+   }
+  ],
+  "kratky_popis": "Přírodní větev z kůry korkového dubu, k lezení i jako úkryt.",
+  "popis": "Větev je z kůry korkového dubu a odolává vodě, vlhkosti i hnilobě, takže se hodí do tropických i pouštních terárií. Rozšiřuje prostor pro pohyb a lze na ni uchytit epifytní rostliny, například tilandsie nebo bromélie. Dá se dezinfikovat, proto ji lze použít i v karanténních ubikacích. Každý kus má jiný tvar, vyrábí se na Slovensku.",
+  "parametry": [
+   [
+    "Materiál",
+    "kůra korkového dubu, 100% přírodní"
+   ],
+   [
+    "Velikosti",
+    "S, M, L, XL (15–120 cm)"
+   ],
+   [
+    "Odolnost",
+    "voda, vlhkost, hniloba"
+   ],
+   [
+    "Dezinfekce",
+    "možná"
+   ],
+   [
+    "Země výroby",
+    "Slovensko"
+   ]
+  ],
+  "pece": [],
+  "foto": [
+   "produkty/repti-planet-korkova-vetev.jpg"
+  ],
+  "foto_zdroj": "https://www.akva-exo.cz/obrazky/large/17623-1.jpg",
+  "foto_autor": "Repti Planet",
+  "foto_licence": "produktová fotografie výrobce/prodejce",
+  "ziva": false,
+  "mrazene": false,
+  "stitek": "",
+  "foto_typ": "packshot"
+ },
+ {
+  "slug": "cvrcek-bananovy",
+  "nazev": "Cvrček banánový",
+  "latin": "Gryllus assimilis",
+  "znacka": "",
+  "kat": "teraria-krmny-hmyz",
+  "podkat": "Živý krmný hmyz",
+  "cena": 59,
+  "cena_zdroj": "https://www.akva-exo.cz/detail/teraristika/krmivo/zive/3268/",
+  "varianty": [
+   {
+    "nazev": "1 ks",
+    "cena": 3
+   },
+   {
+    "nazev": "50 ml",
+    "cena": 59
+   },
+   {
+    "nazev": "250 ml",
+    "cena": 275
+   }
+  ],
+  "kratky_popis": "Živí dospělí cvrčci velikosti 1–2 cm jako krmivo pro plazy a obojživelníky.",
+  "popis": "Cvrček banánový je běžné živé krmivo pro chameleony, agamy, gekony a další hmyzožravé plazy. Prodávají se dospělci o velikosti zhruba 1–2 cm, jednotlivě nebo v odměrce 50 a 250 ml. Před zkrmením je vhodné cvrčky poprášit vápníkem nebo vitamínovým přípravkem. Doma je chovejte v boxu s větráním, suchým úkrytem a zdrojem potravy i vlhkosti, například kouskem zeleniny.",
+  "parametry": [
+   [
+    "Druh",
+    "Gryllus assimilis"
+   ],
+   [
+    "Stadium",
+    "dospělci"
+   ],
+   [
+    "Velikost",
+    "cca 1–2 cm"
+   ],
+   [
+    "Balení",
+    "1 ks, 50 ml, 250 ml"
+   ],
+   [
+    "Vhodné pro",
+    "chameleony, agamy, gekony, žáby"
+   ]
+  ],
+  "pece": [
+   [
+    "Teplota",
+    "24–30 °C"
+   ],
+   [
+    "Ubikace",
+    "větraný box s úkryty (proložka na vajíčka)"
+   ],
+   [
+    "Krmení",
+    "zelenina, ovoce, vločky"
+   ],
+   [
+    "Voda",
+    "z vlhké zeleniny nebo gelu, ne miska"
+   ]
+  ],
+  "foto": [
+   "produkty/cvrcek-bananovy.jpg"
+  ],
+  "foto_zdroj": "https://www.akva-exo.cz/obrazky/large/3268-1.jpg",
+  "foto_autor": "Akva-Exo",
+  "foto_licence": "produktová fotografie výrobce/prodejce",
+  "ziva": true,
+  "mrazene": false,
+  "stitek": "",
+  "foto_typ": "foto"
+ },
+ {
+  "slug": "zophobas-morio",
+  "nazev": "Zophobas",
+  "latin": "Zophobas morio",
+  "znacka": "",
+  "kat": "teraria-krmny-hmyz",
+  "podkat": "Živý krmný hmyz",
+  "cena": 35,
+  "cena_zdroj": "https://www.akva-exo.cz/detail/teraristika/krmivo/zive/3266/",
+  "varianty": [
+   {
+    "nazev": "1 ks",
+    "cena": 2
+   },
+   {
+    "nazev": "50 ml",
+    "cena": 35
+   },
+   {
+    "nazev": "250 ml",
+    "cena": 145
+   },
+   {
+    "nazev": "500 ml",
+    "cena": 275
+   }
+  ],
+  "kratky_popis": "Živé larvy potemníka Zophobas morio, výživné krmivo pro větší plazy.",
+  "popis": "Zophobas morio je brouk z Jižní a Střední Ameriky, jako krmivo se používají jeho larvy o délce 4–5 cm. Mají poměrně měkké tělo a hodně tuku, proto se podávají spíš jako doplněk k cvrčkům nebo švábům. Zkrmují se agamám, scinkům, gekonům, větším ještěrkám i hmyzožravým ptákům. Prodávají se jednotlivě nebo v odměrce 50 až 500 ml.",
+  "parametry": [
+   [
+    "Druh",
+    "Zophobas morio"
+   ],
+   [
+    "Stadium",
+    "larvy"
+   ],
+   [
+    "Velikost",
+    "cca 4–5 cm"
+   ],
+   [
+    "Balení",
+    "1 ks, 50 ml, 250 ml, 500 ml"
+   ],
+   [
+    "Vhodné pro",
+    "agamy, scinky, gekony, větší ještěry"
+   ]
+  ],
+  "pece": [
+   [
+    "Teplota",
+    "20–28 °C, ne v lednici"
+   ],
+   [
+    "Ubikace",
+    "box s otruby nebo vločkami"
+   ],
+   [
+    "Krmení",
+    "zelenina, ovoce, vločky"
+   ],
+   [
+    "Pozor",
+    "larvy chované pohromadě se nekuklí"
+   ]
+  ],
+  "foto": [
+   "produkty/zophobas-morio.jpg"
+  ],
+  "foto_zdroj": "https://www.akva-exo.cz/obrazky/large/3266-1.jpg",
+  "foto_autor": "Akva-Exo",
+  "foto_licence": "produktová fotografie výrobce/prodejce",
+  "ziva": true,
+  "mrazene": false,
+  "stitek": "",
+  "foto_typ": "foto"
+ },
+ {
+  "slug": "exo-terra-forest-bark",
+  "nazev": "Forest Bark, 8,8 l",
+  "latin": "",
+  "znacka": "Exo Terra",
+  "kat": "teraria-substraty",
+  "podkat": "Kůra a štěpka",
+  "cena": 342,
+  "cena_zdroj": "https://www.akva-exo.cz/detail/teraristika/podestylka/kura/647/",
+  "varianty": [],
+  "kratky_popis": "Podestýlka z přírodní kůry douglasky pro tropická terária.",
+  "popis": "Kůra je ze 100 % přírodní a pochází z douglasky tisolisté. Dobře nasaje vodu a postupně ji uvolňuje, takže pomáhá udržet vyšší vlhkost vzduchu v teráriu. Pohlcuje výkaly a zvířatům umožňuje přirozené hrabání. Na dno se rozprostírá ve vrstvě 3–5 cm, do míst krmení ji nedávejte, aby ji zvíře nespolklo spolu s potravou.",
+  "parametry": [
+   [
+    "Materiál",
+    "kůra douglasky, 100% přírodní"
+   ],
+   [
+    "Objem",
+    "8,8 l"
+   ],
+   [
+    "Doporučená vrstva",
+    "3–5 cm"
+   ],
+   [
+    "Vlastnosti",
+    "drží vlhkost, pohlcuje výkaly"
+   ],
+   [
+    "Použití",
+    "tropická terária"
+   ],
+   [
+    "Kód výrobce",
+    "PT2752"
+   ]
+  ],
+  "pece": [],
+  "foto": [
+   "produkty/exo-terra-forest-bark.jpg"
+  ],
+  "foto_zdroj": "https://b3248251.assetcdn.net/2.0/3248251/wp-content/uploads/PT2752_01.jpg",
+  "foto_autor": "Exo Terra",
+  "foto_licence": "produktová fotografie výrobce/prodejce",
+  "ziva": false,
+  "mrazene": false,
+  "stitek": "",
+  "foto_typ": "packshot"
+ },
+ {
+  "slug": "repti-planet-3d-pozadi",
+  "nazev": "3D pozadí do terária",
+  "latin": "",
+  "znacka": "Repti Planet",
+  "kat": "teraria-pozadi",
+  "podkat": "3D pozadí",
+  "cena": 781,
+  "cena_zdroj": "https://www.akva-exo.cz/detail/teraristika/dekorace/pozadi/19410/",
+  "varianty": [
+   {
+    "nazev": "27 × 28 × 7,5 cm",
+    "cena": 623
+   },
+   {
+    "nazev": "28 × 41 × 8 cm",
+    "cena": 781
+   },
+   {
+    "nazev": "40,5 × 55,5 × 12 cm",
+    "cena": 1631
+   }
+  ],
+  "kratky_popis": "Ručně malované plastické pozadí se skalní strukturou.",
+  "popis": "Pozadí napodobuje pískovcovou skálu a každý kus je ručně malovaný. Kombinace materiálů je lehká, a přitom tvrdá, takže povrch odolá zvířatům i okusování krmným hmyzem. Zadní strana je upravená tak, aby se akvarijní silikon nanesl rovnoměrně a nevytékal do stran. Čistí se hadříkem nebo měkkým kartáčem.",
+  "parametry": [
+   [
+    "Rozměry",
+    "28 × 41 × 8 cm (další velikosti ve variantách)"
+   ],
+   [
+    "Povrch",
+    "ručně malovaný, skalní struktura"
+   ],
+   [
+    "Odolnost",
+    "tvrdý povrch, odolný proti okusu"
+   ],
+   [
+    "Montáž",
+    "akvarijní silikon"
+   ],
+   [
+    "Údržba",
+    "hadřík nebo měkký kartáč"
+   ]
+  ],
+  "pece": [],
+  "foto": [
+   "produkty/repti-planet-3d-pozadi.jpg"
+  ],
+  "foto_zdroj": "https://www.akva-exo.cz/obrazky/large/19410-2.jpg",
+  "foto_autor": "Repti Planet",
+  "foto_licence": "produktová fotografie výrobce/prodejce",
+  "ziva": false,
+  "mrazene": false,
+  "stitek": "",
+  "foto_typ": "packshot"
+ },
+ {
+  "slug": "repti-planet-digitalni-mlhovac",
+  "nazev": "Digitální mlhovač s časovačem",
+  "latin": "",
+  "znacka": "Repti Planet",
+  "kat": "teraria-vlhkost",
+  "podkat": "Mlhovače",
+  "cena": 1499,
+  "cena_zdroj": "https://www.akva-exo.cz/detail/teraristika/mlhovace/mlhovace/14676/",
+  "varianty": [],
+  "kratky_popis": "Ultrazvukový mlhovač s digitálním časovačem a hadicí do 150 cm.",
+  "popis": "Časovač umožňuje nastavit, jak často, jak dlouho a jak silně bude mlhovač v průběhu dne pracovat. Mlha se vede do terária ohebnou hadicí dlouhou až 150 cm, s adaptérem ji lze rozdělit do více hadic. Vodu lze dolévat bez sundávání horního krytu a průhledná nádoba ukazuje, kolik jí zbývá. Při nedostatku vody se přístroj sám vypne.",
+  "parametry": [
+   [
+    "Ovládání",
+    "digitální časovač (frekvence, doba, množství mlhy)"
+   ],
+   [
+    "Hadice",
+    "ohebná, až 150 cm"
+   ],
+   [
+    "Nádoba",
+    "průhledná, dolévání shora"
+   ],
+   [
+    "Pojistka",
+    "vypnutí při nedostatku vody"
+   ],
+   [
+    "Balení",
+    "motor, nádrž, víko, hadice, 2 přísavky"
+   ]
+  ],
+  "pece": [],
+  "foto": [
+   "produkty/repti-planet-digitalni-mlhovac.jpg"
+  ],
+  "foto_zdroj": "https://www.akva-exo.cz/obrazky/large/14676-1.jpg",
+  "foto_autor": "Repti Planet",
+  "foto_licence": "produktová fotografie výrobce/prodejce",
+  "ziva": false,
+  "mrazene": false,
+  "stitek": "",
+  "foto_typ": "packshot"
+ },
+ {
+  "slug": "repti-planet-teleskopicky-hak",
+  "nazev": "Teleskopický hák na hady 21–60 cm",
+  "latin": "",
+  "znacka": "Repti Planet",
+  "kat": "teraria-prislusenstvi",
+  "podkat": "Háky a pinzety",
+  "cena": 199,
+  "cena_zdroj": "https://www.akva-exo.cz/detail/teraristika/pomucky/haky-kleste/14718/",
+  "varianty": [],
+  "kratky_popis": "Skládací nerezový hák na manipulaci s mláďaty a menšími hady.",
+  "popis": "Hák je z nerezové oceli a vysouvá se z 21 na 60 cm, složený se vejde do kapsy. Zaoblená špička chrání hada před poraněním při zvedání. Je určený pro mláďata a středně velké hady do hmotnosti zhruba 1 kg. Hodí se pro přesun hada při čištění terária i do terénu.",
+  "parametry": [
+   [
+    "Materiál",
+    "nerezová ocel"
+   ],
+   [
+    "Délka",
+    "21–60 cm, teleskopická"
+   ],
+   [
+    "Špička",
+    "zaoblená"
+   ],
+   [
+    "Nosnost",
+    "hadi do cca 1 kg"
+   ],
+   [
+    "Složený",
+    "do kapsy"
+   ]
+  ],
+  "pece": [],
+  "foto": [
+   "produkty/repti-planet-teleskopicky-hak.jpg"
+  ],
+  "foto_zdroj": "https://www.akva-exo.cz/obrazky/large/14718-1.jpg",
+  "foto_autor": "Repti Planet",
+  "foto_licence": "produktová fotografie výrobce/prodejce",
+  "ziva": false,
+  "mrazene": false,
+  "stitek": "",
+  "foto_typ": "packshot"
+ },
+ {
+  "slug": "exo-terra-skrin-pod-terarium",
+  "nazev": "Skříň pod terárium",
+  "latin": "",
+  "znacka": "Exo Terra",
+  "kat": "teraria-stolky",
+  "podkat": "Skříňky pod terária",
+  "cena": 3867,
+  "cena_zdroj": "https://orangefrog.store/cs/product/skrin-pod-terarium-exo-terra-small/",
+  "varianty": [
+   {
+    "nazev": "Small, 45,4 × 45,4 × 70,5 cm",
+    "cena": 3867
+   },
+   {
+    "nazev": "Medium, 61,5 × 46,5 × 70,5 cm",
+    "cena": 4110
+   },
+   {
+    "nazev": "Large, 91,5 × 46,5 × 70,5 cm",
+    "cena": 5326
+   }
+  ],
+  "kratky_popis": "Černá skříňka s dvířky z kouřového tvrzeného skla, rozměrově sladěná s terárii Exo Terra.",
+  "popis": "Půdorys jednotlivých velikostí odpovídá teráriím Exo Terra Natural Small, Medium a Large. Uzavřený prostor za dvířky z tónovaného tvrzeného skla pojme krmivo a příslušenství, nad ním je otevřená police. Dvířka se otevírají na kovových pantech a drží zavřená magnety. Skříňka se dodává rozložená, vyrábí se ve Velké Británii z materiálů s certifikací FSC.",
+  "parametry": [
+   [
+    "Rozměry",
+    "45,4 × 45,4 / 61,5 × 46,5 / 91,5 × 46,5 cm, výška 70,5 cm"
+   ],
+   [
+    "Barva",
+    "černá"
+   ],
+   [
+    "Dvířka",
+    "tónované tvrzené sklo, magnetické zavírání"
+   ],
+   [
+    "Úložný prostor",
+    "uzavřený + otevřená police"
+   ],
+   [
+    "Materiál",
+    "deska s certifikací FSC"
+   ],
+   [
+    "Země výroby",
+    "Velká Británie"
+   ]
+  ],
+  "pece": [],
+  "foto": [
+   "produkty/exo-terra-skrin-pod-terarium.jpg"
+  ],
+  "foto_zdroj": "https://b3248251.assetcdn.net/2.0/3248251/wp-content/uploads/PT2707_02.jpg",
+  "foto_autor": "Exo Terra",
+  "foto_licence": "produktová fotografie výrobce/prodejce",
+  "ziva": false,
+  "mrazene": false,
+  "stitek": "",
+  "foto_typ": "packshot"
+ },
+ {
+  "slug": "diversa-stolek-budget",
+  "nazev": "Stolek Budget",
+  "latin": "",
+  "znacka": "Diversa",
+  "kat": "teraria-stolky",
+  "podkat": "Stolky",
+  "cena": 1299,
+  "cena_zdroj": "https://www.akva-tera.cz/diversa-stolek-budget-60x30x60-cm-2/",
+  "varianty": [
+   {
+    "nazev": "60 × 30 × 60 cm",
+    "cena": 1299
+   },
+   {
+    "nazev": "80 × 35 × 60 cm",
+    "cena": 1599
+   },
+   {
+    "nazev": "100 × 40 × 60 cm",
+    "cena": 2099
+   }
+  ],
+  "kratky_popis": "Jednoduchý otevřený stolek s policí pod akvárium nebo terárium.",
+  "popis": "Stolek má pevnou desku, spodní podstavu a mezipolici, na kterou se vejde krmivo nebo technika. Vyrábí se v půdorysech 60 × 30, 80 × 35 a 100 × 40 cm, vždy ve výšce 60 cm. Na výběr je sedm dekorů: černá, bílá, buk, javor, višeň, wenge a ořech. Dodává se rozložený, montáž je jednoduchá a návod je součástí balení.",
+  "parametry": [
+   [
+    "Rozměry",
+    "60 × 30, 80 × 35 nebo 100 × 40 cm"
+   ],
+   [
+    "Výška",
+    "60 cm"
+   ],
+   [
+    "Tvar",
+    "rovný"
+   ],
+   [
+    "Dekory",
+    "černá, bílá, buk, javor, višeň, wenge, ořech"
+   ],
+   [
+    "Dodání",
+    "rozložený, nutná montáž"
+   ]
+  ],
+  "pece": [],
+  "foto": [
+   "produkty/diversa-stolek-budget.jpg"
+  ],
+  "foto_zdroj": "https://cdn.myshoptet.com/usr/www.akva-tera.cz/user/shop/big/88549-11_obrazek_1-jpg.jpg",
+  "foto_autor": "Diversa",
+  "foto_licence": "produktová fotografie výrobce/prodejce",
+  "ziva": false,
+  "mrazene": false,
+  "stitek": "",
+  "foto_typ": "packshot"
+ },
+ {
+  "slug": "ficus-pumila",
+  "nazev": "Fíkovník plazivý",
+  "latin": "Ficus pumila",
+  "znacka": "",
+  "kat": "teraria-rostliny",
+  "podkat": "Popínavé rostliny",
+  "cena": 109,
+  "cena_zdroj": "https://orangefrog.store/cs/product/ficus-pumila-4/",
+  "varianty": [],
+  "kratky_popis": "Živá popínavá rostlina s drobnými listy, která porůstá zadní stěnu terária.",
+  "popis": "Ficus pumila pochází z východní Asie, kde v přírodě pokrývá kmeny stromů a skály. V teráriu se pomocí příčepivých kořenů uchytí na pozadí, korku nebo dekoracích a postupně vytvoří hustou zelenou stěnu. Roste rychle, snese seřezávání a dobře se hodí do vlhkých pralesních terárií a paludárií. Potřebuje rozptýlené světlo a pravidelné rosení.",
+  "parametry": [
+   [
+    "Druh",
+    "Ficus pumila"
+   ],
+   [
+    "Typ",
+    "popínavá, příčepivé kořeny"
+   ],
+   [
+    "Původ",
+    "východní Asie"
+   ],
+   [
+    "Růst",
+    "rychlý"
+   ],
+   [
+    "Dodání",
+    "v kelímku"
+   ]
+  ],
+  "pece": [
+   [
+    "Teplota",
+    "20–28 °C"
+   ],
+   [
+    "Světlo",
+    "rozptýlené, bez přímého slunce"
+   ],
+   [
+    "Vlhkost",
+    "vysoká, pravidelné rosení"
+   ],
+   [
+    "Náročnost",
+    "nízká"
+   ],
+   [
+    "Vhodné do",
+    "tropická terária a paludária"
+   ]
+  ],
+  "foto": [
+   "produkty/ficus-pumila.jpg"
+  ],
+  "foto_zdroj": "https://orangefrog.store/wp-content/uploads/2025/08/7.jpg",
+  "foto_autor": "OrangeFrog",
+  "foto_licence": "produktová fotografie výrobce/prodejce",
+  "ziva": true,
+  "mrazene": false,
+  "stitek": "",
+  "foto_typ": "foto"
+ },
+ {
+  "slug": "neoregelia-chili-verde",
+  "nazev": "Neoregelia ‚Chili Verde‘",
+  "latin": "Neoregelia ‚Chili Verde‘",
+  "znacka": "",
+  "kat": "teraria-rostliny",
+  "podkat": "Bromélie",
+  "cena": 484,
+  "cena_zdroj": "https://orangefrog.store/cs/product/neoregelia-chili-verde-7/",
+  "varianty": [],
+  "kratky_popis": "Živá bromélie se žlutozelenou růžicí s červenými skvrnami, zadržuje vodu v listech.",
+  "popis": "Neoregelie jsou epifytické bromélie z tropů Jižní Ameriky, které v přírodě rostou na kmenech a větvích stromů. Listová růžice zadržuje vodu, ze které mohou zvířata pít, a v teráriu pomáhá udržet vyšší vlhkost. Šlechtěný kultivar ‚Chili Verde‘ má žlutozelené listy s červenými skvrnami a okraji. Rostlinu lze posadit do substrátu nebo uchytit na korek či kořen.",
+  "parametry": [
+   [
+    "Rod",
+    "Neoregelia (bromélie)"
+   ],
+   [
+    "Kultivar",
+    "Chili Verde"
+   ],
+   [
+    "Typ",
+    "epifyt"
+   ],
+   [
+    "Původ rodu",
+    "tropy Jižní Ameriky"
+   ],
+   [
+    "Zbarvení",
+    "žlutozelené s červenými skvrnami"
+   ]
+  ],
+  "pece": [
+   [
+    "Teplota",
+    "20–28 °C"
+   ],
+   [
+    "Světlo",
+    "jasné rozptýlené"
+   ],
+   [
+    "Vlhkost",
+    "vysoká, voda v růžici"
+   ],
+   [
+    "Zálivka",
+    "do středu růžice, vodu občas vyměnit"
+   ],
+   [
+    "Vhodné do",
+    "tropická terária a paludária"
+   ]
+  ],
+  "foto": [
+   "produkty/neoregelia-chili-verde.jpg"
+  ],
+  "foto_zdroj": "https://orangefrog.store/wp-content/uploads/2025/07/1.jpg",
+  "foto_autor": "OrangeFrog",
+  "foto_licence": "produktová fotografie výrobce/prodejce",
+  "ziva": true,
+  "mrazene": false,
+  "stitek": "",
+  "foto_typ": "foto"
+ },
+ {
+  "slug": "oase-aquanet",
+  "nazev": "AquaNet – ochranná síť na jezírko",
+  "latin": "",
+  "znacka": "Oase",
+  "kat": "jezirka-prislusenstvi",
+  "podkat": "Ochranné sítě",
+  "cena": 316,
+  "cena_zdroj": "https://www.jezirka.cz/produkt/aquanet-1-3-x-4-m",
+  "varianty": [
+   {
+    "nazev": "AquaNet 1 – 3 × 4 m",
+    "cena": 316
+   },
+   {
+    "nazev": "AquaNet 2 – 4 × 8 m",
+    "cena": 507
+   }
+  ],
+  "kratky_popis": "Ochranná síť proti spadanému listí, která se napne nad hladinu jezírka.",
+  "popis": "Síť AquaNet se napíná nad jezírko a zachytává listí, větve a jiné nečistoty dřív, než spadnou do vody a začnou se rozkládat. Oka mají velikost 20 mm a materiál je odolný vůči povětrnostním vlivům. Síť se upevňuje kolíky po obvodu jezírka, které jsou součástí balení. Velikost 3 × 4 m (AquaNet 1) obsahuje 8 kolíků, velikost 4 × 8 m (AquaNet 2) 12 kolíků.",
+  "parametry": [
+   [
+    "Rozměr",
+    "3 × 4 m (varianta 4 × 8 m)"
+   ],
+   [
+    "Velikost ok",
+    "20 mm"
+   ],
+   [
+    "Kolíky k ukotvení",
+    "8 ks (u 4 × 8 m 12 ks)"
+   ],
+   [
+    "Materiál",
+    "odolný vůči povětrnostním vlivům"
+   ],
+   [
+    "Záruka",
+    "2 roky"
+   ]
+  ],
+  "pece": [],
+  "foto": [
+   "produkty/oase-aquanet.jpg"
+  ],
+  "foto_zdroj": "https://static1.jezirka.cz/4470/aquanet-1-3-x-4-m.jpg",
+  "foto_autor": "Oase",
+  "foto_licence": "produktová fotografie výrobce/prodejce",
+  "ziva": false,
+  "mrazene": false,
+  "stitek": "",
+  "foto_typ": "packshot"
+ },
+ {
+  "slug": "oase-profi-pond-net",
+  "nazev": "Profi Pond Net – podběrák s výměnnými síťkami",
+  "latin": "",
+  "znacka": "Oase",
+  "kat": "jezirka-prislusenstvi",
+  "podkat": "Podběráky",
+  "cena": 965,
+  "cena_zdroj": "https://www.jezirka.cz/produkt/profi-pond-net",
+  "varianty": [],
+  "kratky_popis": "Teleskopický podběrák se dvěma výměnnými síťkami na nečistoty i řasy.",
+  "popis": "Profi Pond Net má hliníkovou teleskopickou rukojeť nastavitelnou od 113 do 190 cm. Lichoběžníkový rám o rozměru 40 × 30 cm umožňuje dosáhnout i ke dnu a do rohů jezírka. V balení jsou dvě síťky: jemná s oky 0,3 mm a hloubkou 10 cm na řasy a drobné nečistoty a hrubá s oky 4–5 mm a hloubkou 20 cm na listí. Síťky se dají vyměnit bez nářadí.",
+  "parametry": [
+   [
+    "Celková délka",
+    "230 cm"
+   ],
+   [
+    "Teleskopická rukojeť",
+    "113–190 cm, hliník"
+   ],
+   [
+    "Rozměr síťky",
+    "40 × 30 × 20 cm, lichoběžník"
+   ],
+   [
+    "Jemná síťka",
+    "oka 0,3 mm, hloubka 10 cm"
+   ],
+   [
+    "Hrubá síťka",
+    "oka 4–5 mm, hloubka 20 cm"
+   ],
+   [
+    "Záruka",
+    "2 roky"
+   ]
+  ],
+  "pece": [],
+  "foto": [
+   "produkty/oase-profi-pond-net.jpg"
+  ],
+  "foto_zdroj": "https://static1.jezirka.cz/10610/profi-pond-net.jpg",
+  "foto_autor": "Oase",
+  "foto_licence": "produktová fotografie výrobce/prodejce",
+  "ziva": false,
+  "mrazene": false,
+  "stitek": "",
+  "foto_typ": "packshot"
+ },
+ {
+  "slug": "oase-pondovac-classic",
+  "nazev": "PondoVac Classic",
+  "latin": "",
+  "znacka": "Oase",
+  "kat": "jezirka-vysavace",
+  "podkat": "Kalové vysavače",
+  "cena": 6354,
+  "cena_zdroj": "https://www.jezirka.cz/produkt/pondovac-classic",
+  "varianty": [],
+  "kratky_popis": "Jednokomorový vysavač kalu pro menší jezírka do hloubky 2 m.",
+  "popis": "PondoVac Classic odsává kal, listí a usazeniny ze dna jezírka do 27litrové nádrže. Když se nádrž naplní, vysavač se automaticky vypne a vyprázdní ji vypouštěcí hadicí, pak pokračuje v sání. Pracuje do hloubky 2 m se sací hadicí dlouhou 4 m. V balení jsou čtyři hubice: štěrbinová, na řasy, plochá s gumovou lištou a univerzální s nastavitelným otvorem 2–10 mm.",
+  "parametry": [
+   [
+    "Příkon",
+    "1400 W"
+   ],
+   [
+    "Max. sací výkon",
+    "3000 l/h"
+   ],
+   [
+    "Max. hloubka sání",
+    "2 m"
+   ],
+   [
+    "Sací / vypouštěcí hadice",
+    "4 m / 2 m"
+   ],
+   [
+    "Objem nádrže",
+    "27 l"
+   ],
+   [
+    "Hmotnost",
+    "9,5 kg"
+   ],
+   [
+    "Záruka",
+    "2 roky"
+   ]
+  ],
+  "pece": [],
+  "foto": [
+   "produkty/oase-pondovac-classic.jpg"
+  ],
+  "foto_zdroj": "https://static1.jezirka.cz/4419/pondovac-classic.jpg",
+  "foto_autor": "Oase",
+  "foto_licence": "produktová fotografie výrobce/prodejce",
+  "ziva": false,
+  "mrazene": false,
+  "stitek": "",
+  "foto_typ": "packshot"
+ },
+ {
+  "slug": "oase-pondovac-4",
+  "nazev": "PondoVac 4",
+  "latin": "",
+  "znacka": "Oase",
+  "kat": "jezirka-vysavace",
+  "podkat": "Kalové vysavače",
+  "cena": 13217,
+  "cena_zdroj": "https://www.jezirka.cz/produkt/pondovac-4",
+  "varianty": [],
+  "kratky_popis": "Dvoukomorový vysavač kalu, který saje bez přestávek na vyprazdňování.",
+  "popis": "PondoVac 4 má dvě komory, které se střídají: zatímco se jedna plní, druhá se vyprazdňuje, takže sání se nepřerušuje. Výkon 5000 l/h a hloubka sání až 2,4 m stačí i na větší jezírka. Sací hadice měří 5 m, vypouštěcí 2,5 m. Průhledná sací trubka ukazuje, co se právě odsává, a vysavač má kolečka pro snazší přesun.",
+  "parametry": [
+   [
+    "Příkon",
+    "1700 W"
+   ],
+   [
+    "Max. sací výkon",
+    "5000 l/h"
+   ],
+   [
+    "Max. hloubka sání",
+    "2,4 m"
+   ],
+   [
+    "Sací / vypouštěcí hadice",
+    "5 m / 2,5 m"
+   ],
+   [
+    "Systém",
+    "dvoukomorový, nepřetržité sání"
+   ],
+   [
+    "Hmotnost",
+    "13,1 kg"
+   ],
+   [
+    "Záruka",
+    "2 + 1 rok"
+   ]
+  ],
+  "pece": [],
+  "foto": [
+   "produkty/oase-pondovac-4.jpg"
+  ],
+  "foto_zdroj": "https://static1.jezirka.cz/4400/pondovac-4.jpg",
+  "foto_autor": "Oase",
+  "foto_licence": "produktová fotografie výrobce/prodejce",
+  "ziva": false,
+  "mrazene": false,
+  "stitek": "",
+  "foto_typ": "packshot"
+ },
+ {
+  "slug": "oase-aquaskim-40",
+  "nazev": "AquaSkim 40",
+  "latin": "",
+  "znacka": "Oase",
+  "kat": "jezirka-skimmery",
+  "podkat": "Skimmery k čerpadlu",
+  "cena": 2541,
+  "cena_zdroj": "https://www.jezirka.cz/produkt/aquaskim-40",
+  "varianty": [],
+  "kratky_popis": "Plovoucí hladinový skimmer, který se připojí na sání filtračního čerpadla.",
+  "popis": "AquaSkim 40 stahuje z hladiny pyl, listí a prach a vede vodu do čerpadla, které je pak přečerpá do filtru. Funguje s čerpadly o průtoku 6000–16000 l/h a stačí na hladinu do 40 m². Výška se nastavuje v rozmezí 380–880 mm a plovák vyrovná kolísání hladiny až o 120 mm. Nečistoty se zachytávají v koši o objemu 1,4 l.",
+  "parametry": [
+   [
+    "Vhodná čerpadla",
+    "6000–16000 l/h"
+   ],
+   [
+    "Plocha hladiny",
+    "do 40 m²"
+   ],
+   [
+    "Objem koše",
+    "1,4 l"
+   ],
+   [
+    "Výškové nastavení",
+    "380–880 mm"
+   ],
+   [
+    "Vyrovnání hladiny",
+    "120 mm"
+   ],
+   [
+    "Výstup",
+    "1\" / 1¼\" / 1½\""
+   ],
+   [
+    "Záruka",
+    "3 + 2 roky"
+   ]
+  ],
+  "pece": [],
+  "foto": [
+   "produkty/oase-aquaskim-40.jpg"
+  ],
+  "foto_zdroj": "https://static1.jezirka.cz/4550/aquaskim-40.jpg",
+  "foto_autor": "Oase",
+  "foto_licence": "produktová fotografie výrobce/prodejce",
+  "ziva": false,
+  "mrazene": false,
+  "stitek": "",
+  "foto_typ": "packshot"
+ },
+ {
+  "slug": "oase-swimskim-50",
+  "nazev": "SwimSkim 50",
+  "latin": "",
+  "znacka": "Oase",
+  "kat": "jezirka-skimmery",
+  "podkat": "Plovoucí skimmery",
+  "cena": 8133,
+  "cena_zdroj": "https://www.jezirka.cz/produkt/swimskim-50",
+  "varianty": [],
+  "kratky_popis": "Plovoucí skimmer s vlastním čerpadlem pro hladinu do 50 m².",
+  "popis": "SwimSkim 50 volně plave na hladině a nepotřebuje připojení k filtraci, protože má vlastní čerpadlo s průtokem až 3500 l/h. Nečistoty z hladiny zachytává do sběrného koše o objemu 4,5 l. Funkce víru rozvíří vodu u hladiny a zároveň ji provzdušní. Kabel o délce 10 m umožňuje umístit skimmer i dál od břehu.",
+  "parametry": [
+   [
+    "Plocha hladiny",
+    "do 50 m²"
+   ],
+   [
+    "Průtok čerpadla",
+    "max. 3500 l/h"
+   ],
+   [
+    "Příkon",
+    "45 W"
+   ],
+   [
+    "Objem koše",
+    "4,5 l"
+   ],
+   [
+    "Délka kabelu",
+    "10 m"
+   ],
+   [
+    "Hmotnost",
+    "4,54 kg"
+   ],
+   [
+    "Záruka",
+    "2 + 1 rok"
+   ]
+  ],
+  "pece": [],
+  "foto": [
+   "produkty/oase-swimskim-50.jpg"
+  ],
+  "foto_zdroj": "https://static1.jezirka.cz/4599/swimskim-50.jpg",
+  "foto_autor": "Oase",
+  "foto_licence": "produktová fotografie výrobce/prodejce",
+  "ziva": false,
+  "mrazene": false,
+  "stitek": "",
+  "foto_typ": "packshot"
+ },
+ {
+  "slug": "oase-aquarius-fountain-set-1000",
+  "nazev": "Aquarius Fountain Set 1000",
+  "latin": "",
+  "znacka": "Oase",
+  "kat": "jezirka-fontany",
+  "podkat": "Fontánové sety",
+  "cena": 1397,
+  "cena_zdroj": "https://www.jezirka.cz/produkt/aquarius-fountain-set-1000",
+  "varianty": [],
+  "kratky_popis": "Malé fontánové čerpadlo s tryskami pro menší jezírka.",
+  "popis": "Set obsahuje čerpadlo s průtokem 1000 l/h a fontánové trysky pro různé tvary vodního obrazce. Výtlačná výška je až 1,3 m a příkon 11 W. Hadicové přípojky ½\", ¾\" a 1\" umožňují připojit i chrlič nebo jiný vodní prvek. Délka kabelu je 10 m.",
+  "parametry": [
+   [
+    "Max. průtok",
+    "1000 l/h"
+   ],
+   [
+    "Max. výtlačná výška",
+    "1,3 m"
+   ],
+   [
+    "Příkon",
+    "11 W"
+   ],
+   [
+    "Hadicové přípojky",
+    "½\" / ¾\" / 1\""
+   ],
+   [
+    "Délka kabelu",
+    "10 m"
+   ],
+   [
+    "Hmotnost",
+    "1,72 kg"
+   ],
+   [
+    "Záruka",
+    "2 + 1 rok"
+   ]
+  ],
+  "pece": [],
+  "foto": [
+   "produkty/oase-aquarius-fountain-set-1000.jpg"
+  ],
+  "foto_zdroj": "https://static1.jezirka.cz/2093/aquarius-fountain-set-1000.jpg",
+  "foto_autor": "Oase",
+  "foto_licence": "produktová fotografie výrobce/prodejce",
+  "ziva": false,
+  "mrazene": false,
+  "stitek": "",
+  "foto_typ": "packshot"
+ },
+ {
+  "slug": "oase-aquarius-fountain-set-eco-5500",
+  "nazev": "Aquarius Fountain Set Eco 5500",
+  "latin": "",
+  "znacka": "Oase",
+  "kat": "jezirka-fontany",
+  "podkat": "Fontánové sety",
+  "cena": 7879,
+  "cena_zdroj": "https://www.jezirka.cz/produkt/aquarius-fountain-set-eco-5500",
+  "varianty": [],
+  "kratky_popis": "Úsporné fontánové čerpadlo pro velké vodní obrazce a větší jezírka.",
+  "popis": "Fontánový set Eco 5500 má čerpadlo s úsporným motorem, které při příkonu 70 W dodá až 5500 l/h. Výtlačná výška 3,8 m stačí na vysoké vodotrysky i na vícestupňové obrazce. Součástí sady jsou fontánové trysky. Přípojky jsou v rozmezí ¾\" až 1½\", takže čerpadlo může zároveň napájet potok nebo filtr.",
+  "parametry": [
+   [
+    "Max. průtok",
+    "5500 l/h"
+   ],
+   [
+    "Max. výtlačná výška",
+    "3,8 m"
+   ],
+   [
+    "Příkon",
+    "70 W"
+   ],
+   [
+    "Přípojky",
+    "¾\" – 1½\""
+   ],
+   [
+    "Motor",
+    "úsporný (Eco)"
+   ],
+   [
+    "Záruka",
+    "3 + 2 roky"
+   ]
+  ],
+  "pece": [],
+  "foto": [
+   "produkty/oase-aquarius-fountain-set-eco-5500.jpg"
+  ],
+  "foto_zdroj": "https://static1.jezirka.cz/6630/aquarius-fountain-set-eco-5500.jpg",
+  "foto_autor": "Oase",
+  "foto_licence": "produktová fotografie výrobce/prodejce",
+  "ziva": false,
+  "mrazene": false,
+  "stitek": "",
+  "foto_typ": "packshot"
+ },
+ {
+  "slug": "oase-lunaqua-classic-led-set-1",
+  "nazev": "LunAqua Classic LED Set 1",
+  "latin": "",
+  "znacka": "Oase",
+  "kat": "jezirka-osvetleni",
+  "podkat": "Podvodní světla",
+  "cena": 1854,
+  "cena_zdroj": "https://www.jezirka.cz/produkt/lunaqua-classic-led-set-1",
+  "varianty": [],
+  "kratky_popis": "Jedno LED světlo s transformátorem pro nasvícení rostlin nebo vodního prvku.",
+  "popis": "Světlo LunAqua Classic LED má 18 diod v teplé bílé barvě se světelným tokem 31 lm. Lze ho umístit pod vodu i na břeh, protože samotné světlo má krytí IP68. Napájí se bezpečným napětím 12 V přes transformátor, který je součástí sady. Úzký vyzařovací úhel je vhodný k nasvícení fontány, kamenů nebo rostlin.",
+  "parametry": [
+   [
+    "Počet LED",
+    "18, teplá bílá"
+   ],
+   [
+    "Světelný tok",
+    "31 lm"
+   ],
+   [
+    "Příkon",
+    "světlo 1 W, sada 3 W"
+   ],
+   [
+    "Napájení",
+    "230 V / 12 V AC"
+   ],
+   [
+    "Krytí",
+    "IP68 (světlo), IP44 (transformátor)"
+   ],
+   [
+    "Poloviční úhel vyzařování",
+    "20°"
+   ],
+   [
+    "Záruka",
+    "2 roky"
+   ]
+  ],
+  "pece": [],
+  "foto": [
+   "produkty/oase-lunaqua-classic-led-set-1.jpg"
+  ],
+  "foto_zdroj": "https://static1.jezirka.cz/4894/lunaqua-classic-led-set-1.jpg",
+  "foto_autor": "Oase",
+  "foto_licence": "produktová fotografie výrobce/prodejce",
+  "ziva": false,
+  "mrazene": false,
+  "stitek": "",
+  "foto_typ": "packshot"
+ },
+ {
+  "slug": "oase-lunaqua-maxi-led-set-1",
+  "nazev": "LunAqua Maxi LED Set 1",
+  "latin": "",
+  "znacka": "Oase",
+  "kat": "jezirka-osvetleni",
+  "podkat": "Podvodní světla",
+  "cena": 4147,
+  "cena_zdroj": "https://www.jezirka.cz/produkt/lunaqua-maxi-led-set-1",
+  "varianty": [],
+  "kratky_popis": "Nerezové LED světlo s výměnnou optikou pro pod vodu i na zahradu.",
+  "popis": "LunAqua Maxi LED má těleso z nerezové oceli a 3W LED s teplou bílou barvou a tokem 84 lm. V balení jsou dvě optiky s úhlem 10° a 30°, takže lze volit mezi úzkým a širokým svazkem. Světlo se dá připevnit na stěnu, postavit na zem nebo zapíchnout do trávníku pomocí přiloženého bodce. Krytí IP68 umožňuje trvalé umístění pod vodou.",
+  "parametry": [
+   [
+    "Zdroj",
+    "3 W LED, teplá bílá"
+   ],
+   [
+    "Světelný tok",
+    "84 lm"
+   ],
+   [
+    "Optika",
+    "výměnná 10° / 30°"
+   ],
+   [
+    "Materiál",
+    "nerezová ocel"
+   ],
+   [
+    "Krytí",
+    "IP68"
+   ],
+   [
+    "Kabel",
+    "2 m + 5 m"
+   ],
+   [
+    "Záruka",
+    "3 + 2 roky"
+   ]
+  ],
+  "pece": [],
+  "foto": [
+   "produkty/oase-lunaqua-maxi-led-set-1.jpg"
+  ],
+  "foto_zdroj": "https://static1.jezirka.cz/4925/lunaqua-maxi-led-set-1.jpg",
+  "foto_autor": "Oase",
+  "foto_licence": "produktová fotografie výrobce/prodejce",
+  "ziva": false,
+  "mrazene": false,
+  "stitek": "",
+  "foto_typ": "packshot"
+ },
+ {
+  "slug": "oase-chrlic-zaba",
+  "nazev": "Vodní chrlič – žába",
+  "latin": "",
+  "znacka": "Oase",
+  "kat": "jezirka-dekorace",
+  "podkat": "Chrliče",
+  "cena": 812,
+  "cena_zdroj": "https://www.jezirka.cz/produkt/vodni-chrlic-zaba",
+  "varianty": [],
+  "kratky_popis": "Dekorativní chrlič ve tvaru žáby, který stříká vodu zpět do jezírka.",
+  "popis": "Chrlič se postaví na okraj jezírka a připojí hadicí k fontánovému nebo filtračnímu čerpadlu. Proud vody dopadá zpět na hladinu a vodu tím zároveň obohacuje o kyslík. Je vyrobený z polyresinu, který odolává povětrnostním vlivům. Hadicová přípojka 13 mm je z mosazi.",
+  "parametry": [
+   [
+    "Tvar",
+    "žába"
+   ],
+   [
+    "Materiál",
+    "polyresin"
+   ],
+   [
+    "Přípojka",
+    "13 mm, mosaz"
+   ],
+   [
+    "Napájení",
+    "z jezírkového čerpadla (není součástí)"
+   ],
+   [
+    "Záruka",
+    "2 roky"
+   ]
+  ],
+  "pece": [],
+  "foto": [
+   "produkty/oase-chrlic-zaba.jpg"
+  ],
+  "foto_zdroj": "https://static1.jezirka.cz/5591/vodni-chrlic-zaba.jpg",
+  "foto_autor": "Oase",
+  "foto_licence": "produktová fotografie výrobce/prodejce",
+  "ziva": false,
+  "mrazene": false,
+  "stitek": "",
+  "foto_typ": "packshot"
+ },
+ {
+  "slug": "pontec-pondolily",
+  "nazev": "PondoLily – plovoucí leknín",
+  "latin": "",
+  "znacka": "Pontec",
+  "kat": "jezirka-dekorace",
+  "podkat": "Plovoucí dekorace",
+  "cena": 108,
+  "cena_zdroj": "https://www.jezirka.cz/produkt/pondolily-leknin-bily",
+  "varianty": [
+   {
+    "nazev": "bílý",
+    "cena": 108
+   },
+   {
+    "nazev": "červený",
+    "cena": 108
+   },
+   {
+    "nazev": "růžový",
+    "cena": 108
+   },
+   {
+    "nazev": "oranžový",
+    "cena": 108
+   }
+  ],
+  "kratky_popis": "Plastový leknín, který plave na hladině a nepotřebuje péči.",
+  "popis": "PondoLily je věrná napodobenina leknínu z plastu odolného proti povětrnostním vlivům. Květ má průměr asi 17 cm. Na spodní straně je očko, za které lze leknín ukotvit, aby ho vítr neodnesl k okraji. Vyrábí se v bílé, červené, růžové a oranžové barvě.",
+  "parametry": [
+   [
+    "Průměr květu",
+    "cca 17 cm"
+   ],
+   [
+    "Materiál",
+    "plast"
+   ],
+   [
+    "Barvy",
+    "bílá, červená, růžová, oranžová"
+   ],
+   [
+    "Upevnění",
+    "očko na spodní straně"
+   ],
+   [
+    "Záruka",
+    "2 roky"
+   ]
+  ],
+  "pece": [],
+  "foto": [
+   "produkty/pontec-pondolily.jpg"
+  ],
+  "foto_zdroj": "https://static1.jezirka.cz/10752/pondolily-leknin-bily.jpg",
+  "foto_autor": "Pontec",
+  "foto_licence": "produktová fotografie výrobce/prodejce",
+  "ziva": false,
+  "mrazene": false,
+  "stitek": "",
+  "foto_typ": "packshot"
+ },
+ {
+  "slug": "aquaforte-krmitko-5l",
+  "nazev": "Automatické krmítko 5 l",
+  "latin": "",
+  "znacka": "AquaForte",
+  "kat": "jezirka-krmitka",
+  "podkat": "Automatická krmítka",
+  "cena": 2638,
+  "cena_zdroj": "https://www.jezirka-eshop.cz/aquaforte-krmitko-5-l/pro3271.html",
+  "varianty": [],
+  "kratky_popis": "Automatické krmítko na baterie nebo síť s krmením až 6× denně.",
+  "popis": "Krmítko AquaForte dávkuje krmivo až šestkrát denně v nastavených časech a s nastavitelnou velikostí dávky. Zásobník pojme 5 l krmiva a má odnímatelné víko se zámkem. Napájí se čtyřmi bateriemi typu C nebo transformátorem 12 V, který je součástí balení. Displej ukazuje nastavení i stav baterií a tlačítkem lze krmit i ručně.",
+  "parametry": [
+   [
+    "Objem zásobníku",
+    "5 l"
+   ],
+   [
+    "Počet krmení",
+    "až 6× denně"
+   ],
+   [
+    "Nastavení",
+    "čas a velikost dávky"
+   ],
+   [
+    "Napájení",
+    "4× baterie C (LR14) nebo adaptér 12 V"
+   ],
+   [
+    "Displej",
+    "LED, indikace slabé baterie"
+   ],
+   [
+    "Upevnění",
+    "držáky s klipem"
+   ]
+  ],
+  "pece": [],
+  "foto": [
+   "produkty/aquaforte-krmitko-5l.jpg"
+  ],
+  "foto_zdroj": "https://www.jezirka-eshop.cz/produkty/3271/aquaforte-krmitko-5-l-6860.jpg",
+  "foto_autor": "AquaForte",
+  "foto_licence": "produktová fotografie výrobce/prodejce",
+  "ziva": false,
+  "mrazene": false,
+  "stitek": "",
+  "foto_typ": "packshot"
+ },
+ {
+  "slug": "evolution-aqua-evofeed",
+  "nazev": "EVOfeed – automatické krmítko",
+  "latin": "",
+  "znacka": "Evolution Aqua",
+  "kat": "jezirka-krmitka",
+  "podkat": "Automatická krmítka",
+  "cena": 5590,
+  "cena_zdroj": "https://www.jezirka-eshop.cz/evofeed-profi-bateriove-krmitko/pro3325.html",
+  "varianty": [],
+  "kratky_popis": "Krmítko s rozhazovačem, které rozptýlí krmivo po hladině až do 3 m.",
+  "popis": "EVOfeed od britského výrobce Evolution Aqua krmivo nevysypává na jedno místo, ale rozhazuje ho do vzdálenosti 1–3 m v úhlu až 120°. Krmit lze až šestkrát denně a nastavení se zobrazuje na LCD displeji. Zásobník má objem 6 l a je určený pro granule o velikosti 3–10 mm. Napájí ho akumulátor, který na jedno nabití vydrží až 180 dní, nabíječka je součástí balení.",
+  "parametry": [
+   [
+    "Objem zásobníku",
+    "6 l"
+   ],
+   [
+    "Počet krmení",
+    "až 6× denně"
+   ],
+   [
+    "Dosah",
+    "1–3 m, úhel až 120°"
+   ],
+   [
+    "Velikost granulí",
+    "3–10 mm"
+   ],
+   [
+    "Napájení",
+    "akumulátor, až 180 dní na nabití"
+   ],
+   [
+    "Rozměry",
+    "37 × 31 × 40 cm"
+   ]
+  ],
+  "pece": [],
+  "foto": [
+   "produkty/evolution-aqua-evofeed.jpg"
+  ],
+  "foto_zdroj": "https://www.jezirka-eshop.cz/produkty/3325/evofeed-profi-bateriove-krmitko-7000.jpg",
+  "foto_autor": "Evolution Aqua",
+  "foto_licence": "produktová fotografie výrobce/prodejce",
+  "ziva": false,
+  "mrazene": false,
+  "stitek": "",
+  "foto_typ": "packshot"
+ },
+ {
+  "slug": "oase-aquarius-solar-1500",
+  "nazev": "Aquarius Solar 1500",
+  "latin": "",
+  "znacka": "Oase",
+  "kat": "jezirka-solarni",
+  "podkat": "Solární čerpadla",
+  "cena": 6862,
+  "cena_zdroj": "https://www.jezirka.cz/produkt/aquarius-solar-1500",
+  "varianty": [],
+  "kratky_popis": "Solární čerpadlo pro fontánu nebo potůček bez připojení k síti.",
+  "popis": "Aquarius Solar 1500 se napájí ze solárního panelu napětím 12 V, takže u jezírka není potřeba elektrická přípojka. Čerpadlo dodá až 1500 l/h a vodu vytlačí do výšky 3 m. Instaluje se pod vodu a sací plocha filtru 825 cm² chrání motor před nečistotami. Kabel k panelu měří 5 m.",
+  "parametry": [
+   [
+    "Max. průtok",
+    "1500 l/h"
+   ],
+   [
+    "Max. výtlačná výška",
+    "3 m"
+   ],
+   [
+    "Příkon",
+    "17 W"
+   ],
+   [
+    "Napětí",
+    "12 V (solární)"
+   ],
+   [
+    "Délka kabelu",
+    "5 m"
+   ],
+   [
+    "Rozměry",
+    "220 × 130 × 135 mm"
+   ],
+   [
+    "Záruka",
+    "3 + 2 roky"
+   ]
+  ],
+  "pece": [],
+  "foto": [
+   "produkty/oase-aquarius-solar-1500.jpg"
+  ],
+  "foto_zdroj": "https://static1.jezirka.cz/6679/aquarius-solar-1500.jpg",
+  "foto_autor": "Oase",
+  "foto_licence": "produktová fotografie výrobce/prodejce",
+  "ziva": false,
+  "mrazene": false,
+  "stitek": "",
+  "foto_typ": "packshot"
+ },
+ {
+  "slug": "pontec-pondosolar-air-150-plus",
+  "nazev": "PondoSolar Air 150 Plus",
+  "latin": "",
+  "znacka": "Pontec",
+  "kat": "jezirka-solarni",
+  "podkat": "Solární vzduchování",
+  "cena": 1395,
+  "cena_zdroj": "https://www.jezirka-eshop.cz/pontec-pondosolar-air-150-plus/pro2536.html",
+  "varianty": [],
+  "kratky_popis": "Solární vzduchovací set s baterií, který provzdušňuje vodu i v noci.",
+  "popis": "Set tvoří vzduchovací kompresor, solární panel s výkonem 1 W a vzduchovací kámen s hadicí dlouhou 200 cm. Během dne panel pohání kompresor a nabíjí lithium-iontovou baterii s kapacitou 2000 mAh. Z baterie běží vzduchování za soumraku a v noci, kdy obsah kyslíku ve vodě klesá. Výkon je zhruba 80 l vzduchu za hodinu, set se hodí pro malá jezírka a nádoby.",
+  "parametry": [
+   [
+    "Výkon vzduchu",
+    "cca 80 l/h"
+   ],
+   [
+    "Solární panel",
+    "1 W / 6 V"
+   ],
+   [
+    "Baterie",
+    "Li-ion 3,7 V / 2000 mAh"
+   ],
+   [
+    "Hadice",
+    "200 cm"
+   ],
+   [
+    "Součást balení",
+    "vzduchovací kámen"
+   ]
+  ],
+  "pece": [],
+  "foto": [
+   "produkty/pontec-pondosolar-air-150-plus.jpg"
+  ],
+  "foto_zdroj": "https://www.jezirka-eshop.cz/produkty/2536/pontec-pondosolar-air-150-plus-4997.jpg",
+  "foto_autor": "Pontec",
+  "foto_licence": "produktová fotografie výrobce/prodejce",
+  "ziva": false,
+  "mrazene": false,
+  "stitek": "",
+  "foto_typ": "packshot"
+ },
+ {
+  "slug": "oase-biosmart-set-7000",
+  "nazev": "BioSmart Set 7000",
+  "latin": "",
+  "znacka": "Oase",
+  "kat": "jezirka-filtrace",
+  "podkat": "Průtokové filtry",
+  "cena": 7625,
+  "cena_zdroj": "https://www.jezirka.cz/produkt/biosmart-set-7000",
+  "varianty": [],
+  "kratky_popis": "Průtokový filtr s UVC lampou a čerpadlem v jednom balení pro jezírka do 7 m³.",
+  "popis": "Sada obsahuje průtokový filtr BioSmart 7000 s vestavěnou UVC lampou 9 W, čerpadlo s průtokem 2500 l/h a 3 m hadice. Filtr je určen pro jezírka do 7 m³, s rybami do 3,5 m³ a s koi do 1,7 m³. Vodu čistí tři filtrační houby, které se perou pomocí madel bez vyndávání. Indikátor zanesení ukazuje, kdy je čištění potřeba, a filtr lze zakopat do třetiny výšky.",
+  "parametry": [
+   [
+    "Objem jezírka",
+    "do 7 m³, s rybami 3,5 m³, s koi 1,7 m³"
+   ],
+   [
+    "UVC lampa",
+    "9 W"
+   ],
+   [
+    "Čerpadlo",
+    "2500 l/h, 40 W"
+   ],
+   [
+    "Filtrační média",
+    "3 houby"
+   ],
+   [
+    "Vstup / výstup",
+    "¾\"–1½\" / DN 50"
+   ],
+   [
+    "Hmotnost",
+    "6,16 kg"
+   ],
+   [
+    "Záruka",
+    "2 roky"
+   ]
+  ],
+  "pece": [],
+  "foto": [
+   "produkty/oase-biosmart-set-7000.jpg"
+  ],
+  "foto_zdroj": "https://static1.jezirka.cz/3364/biosmart-set-7000.jpg",
+  "foto_autor": "Oase",
+  "foto_licence": "produktová fotografie výrobce/prodejce",
+  "ziva": false,
+  "mrazene": false,
+  "stitek": "",
+  "foto_typ": "packshot"
+ },
+ {
+  "slug": "oase-vitronic-18w",
+  "nazev": "Vitronic 18 W",
+  "latin": "",
+  "znacka": "Oase",
+  "kat": "jezirka-uv",
+  "podkat": "UV-C lampy",
+  "cena": 4524,
+  "cena_zdroj": "https://www.jezirka.cz/produkt/vitronic-18-w6",
+  "varianty": [],
+  "kratky_popis": "UV-C lampa 18 W proti zelené vodě pro jezírka do 20 m³.",
+  "popis": "Vitronic se zapojuje mezi čerpadlo a filtr a UV-C zářením ničí řasy volně plovoucí ve vodě, které způsobují její zelené zbarvení. Odumřelé řasy se shlukují a zachytí je následný filtr. Lampa s výkonem 18 W stačí pro jezírka do 20 m³, s rybami do 10 m³ a s koi do 5 m³. Maximální průtok je 3500 l/h a přípojky jsou v rozmezí 1\" až 1½\".",
+  "parametry": [
+   [
+    "Výkon UVC",
+    "18 W"
+   ],
+   [
+    "Max. průtok",
+    "3500 l/h"
+   ],
+   [
+    "Objem jezírka",
+    "do 20 m³, s rybami 10 m³, s koi 5 m³"
+   ],
+   [
+    "Max. tlak",
+    "0,6 bar"
+   ],
+   [
+    "Přípojky",
+    "1\" – 1½\""
+   ],
+   [
+    "Hmotnost",
+    "2,12 kg"
+   ],
+   [
+    "Záruka",
+    "2 roky"
+   ]
+  ],
+  "pece": [],
+  "foto": [
+   "produkty/oase-vitronic-18w.jpg"
+  ],
+  "foto_zdroj": "https://static1.jezirka.cz/1654/vitronic-18-w6.jpg",
+  "foto_autor": "Oase",
+  "foto_licence": "produktová fotografie výrobce/prodejce",
+  "ziva": false,
+  "mrazene": false,
+  "stitek": "",
+  "foto_typ": "packshot"
+ },
+ {
+  "slug": "oase-aquamax-eco-classic-5500",
+  "nazev": "AquaMax Eco Classic 5500",
+  "latin": "",
+  "znacka": "Oase",
+  "kat": "jezirka-cerpadla",
+  "podkat": "Filtrační čerpadla",
+  "cena": 7116,
+  "cena_zdroj": "https://www.jezirka.cz/produkt/aquamax-eco-classic-5500",
+  "varianty": [],
+  "kratky_popis": "Úsporné filtrační a potokové čerpadlo s průtokem 5300 l/h.",
+  "popis": "AquaMax Eco Classic 5500 je čerpadlo pro filtraci a potoky, které propustí nečistoty do velikosti 8 mm. Motor EC dodá až 5300 l/h při příkonu 60 W a výtlačné výšce 2,8 m. Čerpadlo lze umístit pod vodu i na suchu vedle jezírka. Přípojky jsou na hadice 1\", 1¼\" a 1½\", délka kabelu je 10 m.",
+  "parametry": [
+   [
+    "Max. průtok",
+    "5300 l/h"
+   ],
+   [
+    "Max. výtlačná výška",
+    "2,8 m"
+   ],
+   [
+    "Příkon",
+    "60 W"
+   ],
+   [
+    "Průchodnost nečistot",
+    "do 8 mm"
+   ],
+   [
+    "Přípojky",
+    "1\" / 1¼\" / 1½\""
+   ],
+   [
+    "Instalace",
+    "pod vodou i na suchu"
+   ],
+   [
+    "Záruka",
+    "3 + 2 roky"
+   ]
+  ],
+  "pece": [],
+  "foto": [
+   "produkty/oase-aquamax-eco-classic-5500.jpg"
+  ],
+  "foto_zdroj": "https://static1.jezirka.cz/2709/aquamax-eco-classic-5500.jpg",
+  "foto_autor": "Oase",
+  "foto_licence": "produktová fotografie výrobce/prodejce",
+  "ziva": false,
+  "mrazene": false,
+  "stitek": "",
+  "foto_typ": "packshot"
+ },
+ {
+  "slug": "oase-oxytex-set-500",
+  "nazev": "OxyTex Set 500",
+  "latin": "",
+  "znacka": "Oase",
+  "kat": "jezirka-vzduchovani",
+  "podkat": "Vzduchovací sety",
+  "cena": 4117,
+  "cena_zdroj": "https://www.jezirka.cz/produkt/oxytex-set-500",
+  "varianty": [],
+  "kratky_popis": "Vzduchovací set s kompresorem a biologickou plochou pro osídlení bakteriemi.",
+  "popis": "Sada se skládá z kompresoru AquaOxy 500 a vzduchovacího prvku OxyTex 400, který se pokládá na dno jezírka. Kompresor dodává až 500 l vzduchu za hodinu při příkonu 8 W. OxyTex má biologickou plochu 1,5 m², na které se usazují užitečné bakterie rozkládající organické látky. Součástí jsou dvě hadice o délce 5 m.",
+  "parametry": [
+   [
+    "Max. výkon vzduchu",
+    "500 l/h"
+   ],
+   [
+    "Příkon",
+    "8 W"
+   ],
+   [
+    "Max. tlak",
+    "0,2 bar"
+   ],
+   [
+    "Biologická plocha",
+    "1,5 m²"
+   ],
+   [
+    "Hadice",
+    "2 × 5 m, Ø 4,5 mm"
+   ],
+   [
+    "Hmotnost",
+    "2,5 kg"
+   ],
+   [
+    "Záruka",
+    "2 roky"
+   ]
+  ],
+  "pece": [],
+  "foto": [
+   "produkty/oase-oxytex-set-500.jpg"
+  ],
+  "foto_zdroj": "https://static1.jezirka.cz/1715/oxytex-set-500.jpg",
+  "foto_autor": "Oase",
   "foto_licence": "produktová fotografie výrobce/prodejce",
   "ziva": false,
   "mrazene": false,

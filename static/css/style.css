@@ -1542,3 +1542,16 @@ body.eshop main { background: var(--pozadi-eshop); }
   .hero h1 { font-size: clamp(6rem, 12.5vw, 13rem); font-weight: 500; letter-spacing: -0.055em; text-shadow: 0 4px 40px rgba(7,3,39,.45); }
   .hero__perex { font-size: clamp(1.15rem, 1.45vw, 1.4rem); max-width: 44ch; color: rgba(255,255,255,.92); }
 }
+
+/* ══ 12. 12.: aktivní kategorie se modře „rozsvítí“ (Katharina) ══ */
+.filtry__kat a { position: relative; padding: 7px 10px; margin: 0; border-radius: 3px; transition: background .2s, color .2s; }
+.filtry__kat a:hover { background: rgba(53,27,248,.06); }
+.filtry__kat a[aria-current] { color: #fff; font-weight: 500; background: linear-gradient(90deg, var(--blue), #1538FF); box-shadow: 0 8px 22px -10px rgba(53,27,248,.75), 0 0 0 1px rgba(53,27,248,.4); }
+.filtry__kat a[aria-current] span { color: rgba(255,255,255,.78); }
+.filtry__kat .svet { padding-left: 10px; }
+.eshop .sn__a[aria-current] { color: #fff; text-shadow: 0 0 14px rgba(124,114,255,.9); }
+.eshop .sn__a[aria-current] svg { color: #A9A3FF; }
+.sn__kat a[aria-current], .eshop .sn__kat a[aria-current] { position: relative; color: #fff; font-weight: 500; border-bottom-color: #6E66FF; background: linear-gradient(90deg, rgba(53,27,248,.55), rgba(53,27,248,0)); padding-left: 12px; padding-right: 8px; box-shadow: inset 3px 0 0 #7C72FF; }
+.sn__kat a[aria-current] span, .eshop .sn__kat a[aria-current] span { color: rgba(255,255,255,.75); }
+.mm__kat a[aria-current], .eshop .mm__kat a[aria-current] { color: #fff; font-weight: 500; background: linear-gradient(90deg, rgba(53,27,248,.6), rgba(53,27,248,.08)); margin-left: -15px; padding-left: 13px; padding-right: 10px; box-shadow: inset 3px 0 0 #7C72FF; border-radius: 0 3px 3px 0; }
+.mm__kat a[aria-current] span, .eshop .mm__kat a[aria-current] span { color: rgba(255,255,255,.75); }
