@@ -405,6 +405,15 @@ ul { margin: 0; padding: 0; list-style: none; }
 .filtry__podkat { display: flex; flex-wrap: wrap; gap: 6px; }
 .filtry__podkat button { min-height: 36px; padding: 0 12px; border: 1px solid var(--line-2); border-radius: var(--r); background: #fff; cursor: pointer; font-size: .86rem; }
 .filtry__podkat button[aria-pressed="true"] { background: var(--ink); color: #fff; border-color: var(--ink); }
+.filtry__podkat button span { opacity: .55; font-size: .78rem; margin-left: 2px; }
+.obchod > div { min-width: 0; }
+.podkaty { margin-bottom: 22px; }
+@media (max-width: 1023px) {
+  .podkaty { margin: 0 calc(-1 * var(--gut)) 18px; }
+  .podkaty__rada { flex-wrap: nowrap; overflow-x: auto; padding: 0 var(--gut) 4px; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+  .podkaty__rada::-webkit-scrollbar { display: none; }
+  .podkaty__rada button { flex: none; white-space: nowrap; }
+}
 .nastroje { display: flex; justify-content: space-between; align-items: center; gap: 12px 20px; flex-wrap: wrap; padding-bottom: 18px; margin-bottom: 26px; border-bottom: 1px solid var(--line); }
 .nastroje__pocet { color: var(--muted); font-size: .92rem; margin: 0; }
 .nastroje__prave { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
@@ -414,6 +423,10 @@ ul { margin: 0; padding: 0; list-style: none; }
 .hledani-info { display: flex; gap: 10px; align-items: center; font-size: .92rem; margin: 0 0 18px; }
 .hledani-info button { border: 0; background: none; color: var(--blue); cursor: pointer; padding: 6px 0; text-decoration: underline; }
 .prazdne { padding: 48px 0; text-align: center; color: var(--muted); }
+.vice { display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 40px 0 8px; }
+.vice[hidden] { display: none; }
+.vice__stav { margin: 0; font-size: 14px; color: var(--muted); }
+.vice .tl { min-width: 220px; justify-content: center; }
 .kat-uvod { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 2rem; align-items: center; margin-bottom: 32px; padding: 22px 26px; background: var(--bg-2); border-radius: var(--r); }
 .kat-uvod p { margin: 0; color: var(--text); }
 .kat-uvod figure { margin: 0; border-radius: var(--r); overflow: hidden; aspect-ratio: 16 / 9; }

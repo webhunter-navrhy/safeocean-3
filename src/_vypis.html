@@ -17,15 +17,6 @@
         {% endif %}
       </nav>
     </div>
-    {% if aktivni and podkaty|length > 1 %}
-    <div>
-      <h2>Druh</h2>
-      <div class="filtry__podkat" data-f-podkat>
-        <button type="button" aria-pressed="true" data-podkat="">Vše</button>
-        {% for pk in podkaty %}<button type="button" aria-pressed="false" data-podkat="{{ pk }}">{{ pk }}</button>{% endfor %}
-      </div>
-    </div>
-    {% endif %}
     {% if ma_zive and ma_zive < produkty|length %}
     <div>
       <h2>Dostupnost</h2>
@@ -48,6 +39,14 @@
   </aside>
   <div class="zaclona" data-zaclona hidden></div>
   <div>
+    {% if aktivni and podkaty|length > 1 %}
+    <div class="podkaty" role="group" aria-label="Druh">
+      <div class="filtry__podkat podkaty__rada" data-f-podkat>
+        <button type="button" aria-pressed="true" data-podkat="">Vše</button>
+        {% for pk in podkaty %}<button type="button" aria-pressed="false" data-podkat="{{ pk }}">{{ pk }} <span>{{ produkty|selectattr("podkat", "eq", pk)|list|length }}</span></button>{% endfor %}
+      </div>
+    </div>
+    {% endif %}
     <div class="nastroje">
       <p class="nastroje__pocet" data-pocet aria-live="polite">{{ produkty|length }} produktů</p>
       <div class="nastroje__prave">
@@ -65,6 +64,7 @@
     <div class="mrizka mrizka--3" data-mrizka>
       {% for p in produkty %}{% set loop_i = loop.index0 %}{% include "_produkt_karta.html" %}{% endfor %}
     </div>
+    <div class="vice" data-vice hidden><p class="vice__stav" data-vice-stav></p><button type="button" class="tl" data-vice-tl>Zobrazit další</button></div>
     <p class="prazdne" data-prazdne hidden>{{ "Tomu neodpovídá žádný produkt. Zkuste jiné filtry, nebo nám napište – sehneme i to, co v nabídce není."|cz }}</p>
   </div>
 </div>

@@ -173,8 +173,22 @@
     try { stav.q = (new URLSearchParams(location.search).get('q') || '').trim().toLowerCase(); } catch (e) { /* starý prohlížeč */ }
     if (stav.q) $$('input[name="q"]').forEach(function (i) { i.value = stav.q; });
 
+    var NA_STRANU = 24, limit = NA_STRANU;
+    var vice = $('[data-vice]', obchod), viceStav = $('[data-vice-stav]', obchod);
+    /* zobrazí jen prvních `limit` vyhovujících karet (v aktuálním pořadí v mřížce) */
+    var strankuj = function () {
+      var vyhovuje = $$('[data-karta]', mriz).filter(function (k) { return k.getAttribute('data-ok') === '1'; });
+      vyhovuje.forEach(function (k, i) { k.hidden = i >= limit; });
+      var n = vyhovuje.length;
+      if (vice) {
+        vice.hidden = n <= limit;
+        viceStav.textContent = 'Zobrazeno ' + Math.min(n, limit) + ' z ' + n;
+      }
+    };
+    if (vice) $('[data-vice-tl]', vice).addEventListener('click', function () { limit += NA_STRANU; strankuj(); });
     var filtruj = function () {
       var n = 0;
+      limit = NA_STRANU;
       karty.forEach(function (k) {
         var cena = +k.getAttribute('data-cena');
         var ok = (!stav.podkat || k.getAttribute('data-podkat') === stav.podkat) &&
@@ -182,9 +196,11 @@
           (!stav.znacky.length || stav.znacky.indexOf(k.getAttribute('data-znacka')) > -1) &&
           (!stav.ceny.length || stav.ceny.some(function (r) { return cena >= r[0] && cena < r[1]; })) &&
           (!stav.q || stav.q.split(/\s+/).every(function (s) { return k.getAttribute('data-hledat').indexOf(s) > -1; }));
+        k.setAttribute('data-ok', ok ? '1' : '0');
         k.hidden = !ok;
         if (ok) n++;
       });
+      strankuj();
       pocetEl.textContent = n + ' ' + tvar(n, 'produkt', 'produkty', 'produktů');
       prazdne.hidden = n > 0;
       if (info) {
@@ -225,6 +241,7 @@
         'nazev': function (a, b) { return $('.karta__nazev', a).textContent.localeCompare($('.karta__nazev', b).textContent, 'cs'); }
       }[v];
       karty.slice().sort(srovnej).forEach(function (k) { mriz.appendChild(k); });
+      strankuj();
     });
     /* panel filtrů na mobilu */
     var panel = $('#filtry'), zaclona = $('[data-zaclona]', obchod), otevrit = $('[data-filtry-otevrit]', obchod);

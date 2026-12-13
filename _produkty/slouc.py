@@ -12,7 +12,7 @@ KOREN = Path(__file__).resolve().parent.parent
 ZDROJ = KOREN / "_produkty"
 CIL_FOTO = KOREN / "img" / "produkty"
 KATEGORIE = {k["slug"] for k in json.loads((KOREN / "_data" / "kategorie.json").read_text())}
-PORADI = ["technika", "krmiva-voda", "morske", "sladkovodni", "doplnky", "jezirka", "teraria"]
+PORADI = ["technika", "krmiva-voda", "morske", "morske2", "sladkovodni", "doplnky", "jezirka", "teraria"]
 
 
 def dvojice(v):
